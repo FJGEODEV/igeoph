@@ -1,0 +1,37 @@
+# Photos of Washington, D.C.. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2708
+  w: 1024
+  h: 683
+  c: '#887e6c'
+  cap: ''
+- f: img-2709
+  w: 1024
+  h: 683
+  c: '#70818b'
+  cap: ''
+- f: img-2725
+  w: 1024
+  h: 683
+  c: '#908d87'
+  cap: ''
+- f: img-2735
+  w: 1024
+  h: 683
+  c: '#72838c'
+  cap: ''
+- f: img-2736
+  w: 1024
+  h: 683
+  c: '#acaf8c'
+  cap: ''
+- f: img-2737
+  w: 1024
+  h: 683
+  c: '#9c9fa4'
+  cap: ''
+- f: img-2816
+  w: 683
+  h: 1024
+  c: '#465c70'
+  cap: ''

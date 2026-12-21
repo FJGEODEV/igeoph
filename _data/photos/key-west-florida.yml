@@ -1,0 +1,37 @@
+# Photos of Key West, Florida. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-4630
+  w: 1024
+  h: 683
+  c: '#7a7c84'
+  cap: Keywest
+- f: img-4658
+  w: 1024
+  h: 683
+  c: '#30799e'
+  cap: Cruise in the harbor
+- f: img-4744
+  w: 1024
+  h: 683
+  c: '#595448'
+  cap: Bye today!
+- f: img-4757
+  w: 1024
+  h: 683
+  c: '#90805f'
+  cap: Beautiful sunset
+- f: img-4768
+  w: 1024
+  h: 683
+  c: '#796349'
+  cap: Last minute sunset
+- f: img-4810
+  w: 1024
+  h: 683
+  c: '#6290b0'
+  cap: Beach
+- f: img-4906
+  w: 1024
+  h: 683
+  c: '#5289ac'
+  cap: Happy people

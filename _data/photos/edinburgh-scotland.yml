@@ -1,0 +1,57 @@
+# Photos of Edinburgh, Scotland. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8230
+  w: 1024
+  h: 683
+  c: '#3b6076'
+  cap: Looks like I were in Greece~
+- f: img-8267
+  w: 1024
+  h: 683
+  c: '#758498'
+  cap: The classic British street
+- f: img-8273
+  w: 1024
+  h: 683
+  c: '#748088'
+  cap: Palace of Holyroodhouse
+- f: img-8283
+  w: 1024
+  h: 683
+  c: '#969672'
+  cap: The backyard at Palace of Holyroodhouse
+- f: img-8291
+  w: 1024
+  h: 683
+  c: '#4f433b'
+  cap: Yammy burge
+- f: img-8349
+  w: 1024
+  h: 683
+  c: '#828989'
+  cap: Overview of this beautiful city
+- f: img-8435
+  w: 1024
+  h: 683
+  c: '#516d78'
+  cap: Relax at weekend
+- f: img-8461
+  w: 1024
+  h: 683
+  c: '#74795f'
+  cap: What a wonderful weekend!
+- f: img-8548
+  w: 1024
+  h: 683
+  c: '#7a756b'
+  cap: The most popular view in Edinburgh
+- f: img-8566
+  w: 1024
+  h: 683
+  c: '#89766a'
+  cap: Before sunset
+- f: img-8575
+  w: 1024
+  h: 683
+  c: '#6a7076'
+  cap: The night is coming

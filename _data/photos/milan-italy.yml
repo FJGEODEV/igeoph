@@ -1,0 +1,67 @@
+# Photos of Milan, Italy. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2617-2
+  w: 1024
+  h: 683
+  c: '#a7a89f'
+  cap: In front of Milan Cathedral
+- f: img-2654-2
+  w: 1024
+  h: 683
+  c: '#5f4644'
+  cap: Inside of Milan Cathedral
+- f: img-2678-2
+  w: 1024
+  h: 683
+  c: '#84746e'
+  cap: Milan Cathedral
+- f: img-2685-2
+  w: 1024
+  h: 683
+  c: '#958f88'
+  cap: Milan Cathedral
+- f: img-2712-2
+  w: 1024
+  h: 683
+  c: '#9b938a'
+  cap: Panoramic view of Milan City
+- f: img-2714-2
+  w: 1024
+  h: 683
+  c: '#908782'
+  cap: Panorama view of Milan city
+- f: img-2720-2
+  w: 1024
+  h: 683
+  c: '#958f8c'
+  cap: At the roof of Milan cathedral
+- f: img-2749-2
+  w: 1024
+  h: 683
+  c: '#b7c6c4'
+  cap: Forever San Siro
+- f: img-2759-2
+  w: 1024
+  h: 683
+  c: '#3a2228'
+  cap: AC Milan Musemu
+- f: img-2761-2
+  w: 1024
+  h: 683
+  c: '#6c5862'
+  cap: Interview area
+- f: img-2765-2
+  w: 1024
+  h: 683
+  c: '#755e62'
+  cap: This is where the legend lives
+- f: img-2772-2
+  w: 1024
+  h: 683
+  c: '#6d4c4d'
+  cap: AC Milan locker room
+- f: img-2773-2
+  w: 1024
+  h: 683
+  c: '#503f47'
+  cap: Inter Milan locker room

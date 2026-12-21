@@ -1,0 +1,77 @@
+# Photos of Dubai, UAE. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8085
+  w: 1024
+  h: 683
+  c: '#7c5141'
+  cap: Ibn Battuta Mall
+- f: img-8091
+  w: 683
+  h: 1024
+  c: '#8b8b8f'
+  cap: Burj Khalifa in sunshine
+- f: img-8095
+  w: 1024
+  h: 683
+  c: '#909398'
+  cap: Dubai Mall
+- f: img-8109
+  w: 1024
+  h: 683
+  c: '#5b696c'
+  cap: Dubai Fountain
+- f: img-8133
+  w: 1024
+  h: 683
+  c: '#72644e'
+  cap: Sunset Dubai
+- f: img-8162
+  w: 1024
+  h: 683
+  c: '#665c67'
+  cap: View from Burj Khalifa
+- f: img-8164
+  w: 683
+  h: 1024
+  c: '#332531'
+  cap: Burj Khalifa
+- f: img-8185
+  w: 1024
+  h: 683
+  c: '#7a878b'
+  cap: Burj Al Arab
+- f: img-8191
+  w: 1024
+  h: 683
+  c: '#8a7d78'
+  cap: Madinat Jumeirah
+- f: img-8240
+  w: 1024
+  h: 683
+  c: '#a1a49c'
+  cap: Atlantis, The Palm
+- f: img-8250
+  w: 1024
+  h: 683
+  c: '#885315'
+  cap: Ibn Battuta Mall
+- f: img-8252
+  w: 683
+  h: 1024
+  c: '#653f1e'
+  cap: Ibn Battuta Mall
+- f: img-8264
+  w: 683
+  h: 1024
+  c: '#a66317'
+  cap: Ibn Battuta Mall
+- f: img-8280
+  w: 683
+  h: 1024
+  c: '#4a250c'
+  cap: Ibn Battuta Mall
+- f: img-8300
+  w: 683
+  h: 1024
+  c: '#682b2c'
+  cap: Ibn Battuta Mall

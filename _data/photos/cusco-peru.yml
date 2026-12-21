@@ -1,0 +1,42 @@
+# Photos of Cusco, Peru. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0088
+  w: 1024
+  h: 683
+  c: '#aba99f'
+  cap: Cathedral Basilica of Our Lady of the Assumption, Cusco
+- f: img-0099
+  w: 1024
+  h: 683
+  c: '#aa9799'
+  cap: Local people
+- f: img-0101
+  w: 1024
+  h: 683
+  c: '#aba8a0'
+  cap: Cusco, Peru
+- f: img-0152
+  w: 683
+  h: 1024
+  c: '#a6a5a2'
+  cap: Ancient path
+- f: img-0156
+  w: 1024
+  h: 683
+  c: '#301b24'
+  cap: The night view, house on the hill
+- f: img-0159
+  w: 1024
+  h: 683
+  c: '#361e21'
+  cap: Plaza De Armas
+- f: img-0351
+  w: 1024
+  h: 683
+  c: '#846e66'
+  cap: Cusco street
+- f: img-0415
+  w: 1024
+  h: 683
+  c: '#ab9d94'
+  cap: $2

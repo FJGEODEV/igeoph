@@ -1,0 +1,37 @@
+# Photos of Florence, Italy. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2859-2
+  w: 1024
+  h: 683
+  c: '#75605f'
+  cap: Uffizi Gallery
+- f: img-2864-2
+  w: 1024
+  h: 683
+  c: '#9a9285'
+  cap: Ponte Vecchio
+- f: img-2879-2
+  w: 683
+  h: 1024
+  c: '#835f50'
+  cap: Uffizi Gallery
+- f: img-2886-2
+  w: 1024
+  h: 683
+  c: '#acafa9'
+  cap: Bell tower
+- f: img-2918-2
+  w: 1024
+  h: 683
+  c: '#776c6c'
+  cap: Benvenuto Cellini’s Perseus
+- f: img-2965-2
+  w: 683
+  h: 1024
+  c: '#9d9c95'
+  cap: A sculpture on Ponte Vecchio
+- f: img-2966-2
+  w: 1024
+  h: 683
+  c: '#a4a69b'
+  cap: Florence Bridge

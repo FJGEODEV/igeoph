@@ -1,0 +1,42 @@
+# Photos of Death Valley National Park, Nevada. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6730
+  w: 1024
+  h: 683
+  c: '#566680'
+  cap: Wide angle lens
+- f: img-6765
+  w: 1024
+  h: 683
+  c: '#7e8ea6'
+  cap: Nothing survived
+- f: img-6777
+  w: 1024
+  h: 683
+  c: '#7f7e89'
+  cap: deadly land
+- f: img-6808
+  w: 1024
+  h: 683
+  c: '#aeaaaa'
+  cap: 855 meters below sea level
+- f: img-6812
+  w: 1024
+  h: 683
+  c: '#5a6b80'
+  cap: The only water it can hold
+- f: img-6815
+  w: 1024
+  h: 683
+  c: '#8a97a7'
+  cap: Salt flats
+- f: img-6817
+  w: 1024
+  h: 683
+  c: '#7487a0'
+  cap: Salt road below sea level
+- f: img-6828
+  w: 1024
+  h: 683
+  c: '#cabfb9'
+  cap: Someone

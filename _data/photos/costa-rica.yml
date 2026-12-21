@@ -1,0 +1,67 @@
+# Photos of Costa Rica. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-9369
+  w: 1024
+  h: 683
+  c: '#586167'
+  cap: San Jose, Costa Rica
+- f: img-9374
+  w: 1024
+  h: 683
+  c: '#46515b'
+  cap: Downtown San Jose
+- f: img-9380
+  w: 683
+  h: 1024
+  c: '#828c9a'
+  cap: Downtown San Jose
+- f: img-9391
+  w: 1024
+  h: 683
+  c: '#5f744f'
+  cap: Best hot spring I ever had
+- f: img-9413
+  w: 1024
+  h: 683
+  c: '#647935'
+  cap: One place called Shangri-La
+- f: img-9425
+  w: 1024
+  h: 683
+  c: '#5b6c36'
+  cap: Tabacón Thermal Resort & Spa
+- f: img-9435
+  w: 1024
+  h: 683
+  c: '#585e4c'
+  cap: Tabacón Thermal Resort & Spa
+- f: img-9516
+  w: 1024
+  h: 683
+  c: '#748275'
+  cap: Valcano with ..
+- f: img-9544
+  w: 1024
+  h: 683
+  c: '#81938e'
+  cap: Volcano
+- f: img-9556
+  w: 1024
+  h: 683
+  c: '#878e8a'
+  cap: Effusive rock
+- f: img-9597
+  w: 1024
+  h: 683
+  c: '#597480'
+  cap: Road trip @ Costa Rica
+- f: img-9711
+  w: 1024
+  h: 683
+  c: '#4a443f'
+  cap: Coffee factory
+- f: img-9736
+  w: 1024
+  h: 683
+  c: '#a48045'
+  cap: Different Costa Rica Coffees

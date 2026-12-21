@@ -1,0 +1,27 @@
+# Photos of Seattle, Washington. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1816
+  w: 1024
+  h: 683
+  c: '#63635a'
+  cap: The first Starbucks
+- f: img-1839
+  w: 1024
+  h: 683
+  c: '#939fa4'
+  cap: Seattle Great Wheel
+- f: img-1868
+  w: 1024
+  h: 683
+  c: '#a89393'
+  cap: The Crab Pot
+- f: img-1967
+  w: 1024
+  h: 683
+  c: '#3e778e'
+  cap: panoramic view of Downtown Seattle
+- f: img-1991
+  w: 1024
+  h: 683
+  c: '#211f19'
+  cap: The most famous scene

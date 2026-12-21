@@ -1,0 +1,72 @@
+# Photos of Hawaii. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8542-meitu-17
+  w: 1024
+  h: 683
+  c: '#699387'
+  cap: Hanauma Bay
+- f: img-8570-meitu-16
+  w: 1024
+  h: 683
+  c: '#3fa1b7'
+  cap: Waikiki Beach
+- f: img-8575-meitu-15
+  w: 1024
+  h: 683
+  c: '#3885a2'
+  cap: Waikiki Beach from Moana Westin Hotel
+- f: img-8650-meitu-14
+  w: 1024
+  h: 683
+  c: '#688965'
+  cap: Kualoa Ranch
+- f: img-8699-meitu-13
+  w: 1024
+  h: 683
+  c: '#7ca652'
+  cap: <> @ Kualoa Ranch
+- f: img-8776-meitu-12
+  w: 1024
+  h: 683
+  c: '#545b4c'
+  cap: Punalu’u Black Sand Beach
+- f: img-8819-meitu-11
+  w: 1024
+  h: 683
+  c: '#331006'
+  cap: Hawaii Volcanoes National Park
+- f: img-8863-meitu-10
+  w: 1024
+  h: 683
+  c: '#094771'
+  cap: Sunset @ Big Island
+- f: img-8879-meitu-9
+  w: 1024
+  h: 683
+  c: '#29577c'
+  cap: Mauna Kea Observatories
+- f: img-8994-meitu-7
+  w: 1024
+  h: 683
+  c: '#85a79b'
+  cap: Waipio Valley
+- f: img-9021-meitu-6
+  w: 1024
+  h: 683
+  c: '#78a293'
+  cap: Jeep Wrangler
+- f: img-9285-meitu-1
+  w: 1024
+  h: 683
+  c: '#4d94b4'
+  cap: Panorama view of Honolulu
+- f: img-9313-meitu-3
+  w: 1024
+  h: 683
+  c: '#76a18e'
+  cap: Countless houses
+- f: img-9315-meitu-2
+  w: 1024
+  h: 683
+  c: '#64a298'
+  cap: Diamond Head

@@ -1,0 +1,62 @@
+# Photos of Brussels, Belgium. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6509
+  w: 683
+  h: 1024
+  c: '#b57956'
+  cap: The Smurfs
+- f: img-6512
+  w: 1024
+  h: 683
+  c: '#634236'
+  cap: Delicious Waffle
+- f: img-6518
+  w: 1024
+  h: 683
+  c: '#9e654a'
+  cap: Colorful Chocolate
+- f: img-6519
+  w: 1024
+  h: 683
+  c: '#965b4d'
+  cap: Chocolate Houses
+- f: img-6535
+  w: 1024
+  h: 683
+  c: '#89919c'
+  cap: Downtown Brussels
+- f: img-6548
+  w: 683
+  h: 1024
+  c: '#656a7c'
+  cap: Interesting Ladder
+- f: img-6550
+  w: 1024
+  h: 683
+  c: '#7a8393'
+  cap: Manneken Pis
+- f: img-6552
+  w: 683
+  h: 1024
+  c: '#615a67'
+  cap: Morning in Brussels
+- f: img-6561
+  w: 683
+  h: 1024
+  c: '#7d7d7f'
+  cap: La Maison du Cygne
+- f: img-6564
+  w: 1024
+  h: 683
+  c: '#7a7679'
+  cap: Modern Design
+- f: img-6576
+  w: 683
+  h: 1024
+  c: '#71717f'
+  cap: Brussels Grand Plaza
+- f: img-6586
+  w: 683
+  h: 1024
+  c: '#888285'
+  cap: A Symbol of Honor

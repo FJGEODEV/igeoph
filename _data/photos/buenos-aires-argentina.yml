@@ -1,0 +1,87 @@
+# Photos of Buenos Aires, Argentina. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0704
+  w: 1024
+  h: 683
+  c: '#77767e'
+  cap: Obelisco de Buenos Aires
+- f: img-0715
+  w: 1024
+  h: 683
+  c: '#725f66'
+  cap: Casa Rosada
+- f: img-0719
+  w: 683
+  h: 1024
+  c: '#706d82'
+  cap: Casa Rosada
+- f: img-0748
+  w: 1024
+  h: 683
+  c: '#6d6063'
+  cap: Street graffiti
+- f: img-0768
+  w: 683
+  h: 1024
+  c: '#756c6b'
+  cap: Downtown
+- f: img-0777
+  w: 1024
+  h: 683
+  c: '#9ea598'
+  cap: Plaza del Congreso
+- f: img-0789
+  w: 683
+  h: 1024
+  c: '#8d9093'
+  cap: Palacio del Congreso Nacional
+- f: img-0863
+  w: 1024
+  h: 683
+  c: '#848082'
+  cap: Puerto Madero
+- f: img-0866
+  w: 1024
+  h: 683
+  c: '#959da5'
+  cap: Puente de la Mujer
+- f: img-0932
+  w: 1024
+  h: 683
+  c: '#a15a33'
+  cap: El Ateneo Grand Splendid
+- f: img-0939
+  w: 683
+  h: 1024
+  c: '#9e9e95'
+  cap: La Boca, Buenos Aires
+- f: img-0940
+  w: 683
+  h: 1024
+  c: '#938e81'
+  cap: La Boca, Buenos Aires
+- f: img-0958
+  w: 683
+  h: 1024
+  c: '#99817a'
+  cap: La Boca, Buenos Aires
+- f: img-0967
+  w: 1024
+  h: 683
+  c: '#6c555a'
+  cap: La Boca, Buenos Aires
+- f: img-0969
+  w: 1024
+  h: 683
+  c: '#675356'
+  cap: La Boca, Buenos Aires
+- f: img-0977
+  w: 1024
+  h: 683
+  c: '#78605c'
+  cap: La Boca, Buenos Aires
+- f: img-0981
+  w: 1024
+  h: 683
+  c: '#7f7470'
+  cap: La Boca, Buenos Aires

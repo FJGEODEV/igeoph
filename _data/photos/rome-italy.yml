@@ -1,0 +1,137 @@
+# Photos of Rome, Italy. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-3039-2
+  w: 1024
+  h: 683
+  c: '#85797a'
+  cap: Vatican City
+- f: img-3047-2
+  w: 1024
+  h: 683
+  c: '#736465'
+  cap: Panoramic view of Rome city
+- f: img-3051-2
+  w: 1024
+  h: 683
+  c: '#86857a'
+  cap: Panoramic view of Rome city
+- f: img-3080-2
+  w: 1024
+  h: 683
+  c: '#827d86'
+  cap: Panoramic view of Rome city
+- f: img-3119-2
+  w: 1024
+  h: 683
+  c: '#9399a0'
+  cap: St. Peter’s Basilica
+- f: img-3166-2
+  w: 1024
+  h: 683
+  c: '#9d7c66'
+  cap: St. Peter’s Basilica
+- f: img-3227-2
+  w: 1024
+  h: 683
+  c: '#a7b0b2'
+  cap: Vatican City
+- f: img-3262-2
+  w: 1024
+  h: 683
+  c: '#8d8d93'
+  cap: Vatican City
+- f: img-3338-2
+  w: 1024
+  h: 683
+  c: '#6a585c'
+  cap: Piazza Navona
+- f: img-3354-2
+  w: 1024
+  h: 683
+  c: '#7b7278'
+  cap: Piazza Navona
+- f: img-3377-2
+  w: 1024
+  h: 683
+  c: '#887f7c'
+  cap: Fontana dei Quattro Fiumi
+- f: img-3384-2
+  w: 1024
+  h: 683
+  c: '#795d59'
+  cap: Piazza Navona
+- f: img-3392-2
+  w: 1024
+  h: 683
+  c: '#a3a49e'
+  cap: Fontana dei Quattro Fiumi
+- f: img-3398-2
+  w: 1024
+  h: 683
+  c: '#9e9d9a'
+  cap: Pantheon
+- f: img-3434-2
+  w: 1024
+  h: 683
+  c: '#9b9f9e'
+  cap: Piazza Venezia
+- f: img-3458-2
+  w: 1024
+  h: 683
+  c: '#8e8c8b'
+  cap: Downtown Rome
+- f: img-3499-2
+  w: 1024
+  h: 683
+  c: '#908f89'
+  cap: Foro Romano
+- f: img-3501-2
+  w: 1024
+  h: 683
+  c: '#9b9d94'
+  cap: Foro Romano
+- f: img-3505-2
+  w: 1024
+  h: 683
+  c: '#989893'
+  cap: Foro Romano
+- f: img-3510-2
+  w: 1024
+  h: 683
+  c: '#5f5560'
+  cap: Colosseum
+- f: img-3517-2
+  w: 1024
+  h: 683
+  c: '#7e6963'
+  cap: Inside of Colosseum
+- f: img-3641-2
+  w: 1024
+  h: 683
+  c: '#a7b1b0'
+  cap: Colosseum
+- f: img-3668-2
+  w: 1024
+  h: 683
+  c: '#777480'
+  cap: Protest
+- f: img-3697-2
+  w: 1024
+  h: 683
+  c: '#736c6d'
+  cap: Fontana di Trevi
+- f: img-3715-2
+  w: 683
+  h: 1024
+  c: '#837d7b'
+  cap: Fontana di Trevi
+- f: img-3761-2
+  w: 1024
+  h: 683
+  c: '#48334d'
+  cap: Colosseum
+- f: img-3771-2
+  w: 1024
+  h: 683
+  c: '#412b37'
+  cap: Colosseum

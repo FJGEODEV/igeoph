@@ -1,0 +1,52 @@
+# Photos of Vancouver, British Columbia. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2022
+  w: 1024
+  h: 683
+  c: '#6e90a2'
+  cap: Girl of the Sea
+- f: img-2054
+  w: 1024
+  h: 683
+  c: '#1064a5'
+  cap: Stanley Park
+- f: img-2083
+  w: 1024
+  h: 683
+  c: '#488eb0'
+  cap: Stanley Park
+- f: img-2311
+  w: 1024
+  h: 683
+  c: '#4c3e3e'
+  cap: Capilano Suspension Bridge
+- f: img-2425
+  w: 1024
+  h: 683
+  c: '#31648f'
+  cap: Vancouver sea harbor
+- f: img-2442
+  w: 1024
+  h: 683
+  c: '#477c92'
+  cap: Harbor
+- f: img-2573
+  w: 1024
+  h: 683
+  c: '#7c8a5f'
+  cap: The Butchart Gardens
+- f: img-2791
+  w: 1024
+  h: 683
+  c: '#49819d'
+  cap: Victoria Island
+- f: img-2796
+  w: 1024
+  h: 683
+  c: '#5e91af'
+  cap: Victoria Island
+- f: img-2906
+  w: 1024
+  h: 683
+  c: '#a1712e'
+  cap: My most favorite picture

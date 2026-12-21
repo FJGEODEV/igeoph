@@ -1,0 +1,47 @@
+# Photos of Dublin, Ireland. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8155
+  w: 1024
+  h: 683
+  c: '#5c7795'
+  cap: River Liffey
+- f: img-8187
+  w: 1024
+  h: 683
+  c: '#40352b'
+  cap: Guinness Storehouse – Brewing Process
+- f: img-8192
+  w: 683
+  h: 1024
+  c: '#322a21'
+  cap: Guinness Clock
+- f: img-8195
+  w: 1024
+  h: 683
+  c: '#4f3b1d'
+  cap: Guinness Storehouse
+- f: img-8203
+  w: 1024
+  h: 683
+  c: '#564a48'
+  cap: Guinness Storehouse
+- f: img-8209
+  w: 1024
+  h: 683
+  c: '#626366'
+  cap: Guinness Storehouse – How to be a bartender
+- f: img-8212
+  w: 1024
+  h: 683
+  c: '#5c4a27'
+  cap: Tasting
+- f: img-8222
+  w: 1024
+  h: 683
+  c: '#6d7d93'
+  cap: Ha’penny Bridge
+- f: img-8225
+  w: 1024
+  h: 683
+  c: '#56647e'
+  cap: River Liffey

@@ -1,0 +1,47 @@
+# Photos of Lima, Peru. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0471
+  w: 1024
+  h: 683
+  c: '#928f8b'
+  cap: Municipal Palace
+- f: img-0475
+  w: 1024
+  h: 683
+  c: '#92908a'
+  cap: Cathedral Basilica of St. John the Apostle and Evangelist
+- f: img-0476
+  w: 1024
+  h: 683
+  c: '#9c9c97'
+  cap: Plaza of Central Peru
+- f: img-0478
+  w: 683
+  h: 1024
+  c: '#a4a69b'
+  cap: Palacio Municipal de Lima
+- f: img-0485
+  w: 1024
+  h: 683
+  c: '#a6a59d'
+  cap: Government Palace of Peru
+- f: img-0488
+  w: 683
+  h: 1024
+  c: '#a59e8e'
+  cap: Palacio Municipal de Lima
+- f: img-0500
+  w: 683
+  h: 1024
+  c: '#817171'
+  cap: Soldier
+- f: img-0502
+  w: 683
+  h: 1024
+  c: '#9a9b98'
+  cap: Street view
+- f: img-0510
+  w: 683
+  h: 1024
+  c: '#928f8c'
+  cap: La Catedral de Lima

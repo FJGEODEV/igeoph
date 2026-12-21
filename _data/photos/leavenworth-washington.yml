@@ -1,0 +1,32 @@
+# Photos of Leavenworth, Washington. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0002
+  w: 1024
+  h: 683
+  c: '#718ab0'
+  cap: Beautiful weather~
+- f: img-0031
+  w: 1024
+  h: 683
+  c: '#616f96'
+  cap: Happy Playing
+- f: img-0042
+  w: 1024
+  h: 683
+  c: '#7b8ca5'
+  cap: Family
+- f: img-0043
+  w: 1024
+  h: 683
+  c: '#6191be'
+  cap: Pink house
+- f: img-0062
+  w: 1024
+  h: 683
+  c: '#6a7ba5'
+  cap: Santa~
+- f: img-0067-1
+  w: 1024
+  h: 683
+  c: '#8b7e8c'
+  cap: It’s Christmas time!

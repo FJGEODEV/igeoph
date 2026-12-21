@@ -1,0 +1,47 @@
+# Photos of Mexico City, Mexico. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1033
+  w: 1024
+  h: 683
+  c: '#88817d'
+  cap: Museo Nacional de Historia
+- f: img-1181
+  w: 1024
+  h: 683
+  c: '#8c8b8e'
+  cap: Mexico City Metropolitan Cathedral
+- f: img-1190
+  w: 683
+  h: 1024
+  c: '#afb3ac'
+  cap: Catedral Metropolitana de la Asunción de María
+- f: img-1191
+  w: 683
+  h: 1024
+  c: '#acb8b5'
+  cap: Christmas tree
+- f: img-1241
+  w: 1024
+  h: 683
+  c: '#909293'
+  cap: Sacrifice ruins
+- f: img-1255
+  w: 1024
+  h: 683
+  c: '#998e87'
+  cap: Sacrifice ruins
+- f: img-1265
+  w: 1024
+  h: 683
+  c: '#a2a2a1'
+  cap: Teotihuacan
+- f: img-1294
+  w: 1024
+  h: 683
+  c: '#5f555e'
+  cap: Teotihuacan
+- f: img-1411
+  w: 1024
+  h: 683
+  c: '#9c9d9c'
+  cap: Pirámide del Sol

@@ -1,0 +1,62 @@
+# Photos of Yellowstone National Park, Wyoming. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: dsc-0105
+  w: 1024
+  h: 681
+  c: '#494f62'
+  cap: Looks horrible
+- f: dsc-0113
+  w: 1024
+  h: 681
+  c: '#3f5664'
+  cap: Pine trees in Yellowstone
+- f: dsc-0134
+  w: 1024
+  h: 681
+  c: '#485761'
+  cap: Underground volcano eruption
+- f: dsc-0167
+  w: 1024
+  h: 681
+  c: '#9b978d'
+  cap: Hot and acid
+- f: dsc-0174
+  w: 1024
+  h: 681
+  c: '#3d5d69'
+  cap: Reflected blue ray to your eye
+- f: dsc-0181
+  w: 1024
+  h: 681
+  c: '#44626c'
+  cap: Hot Spring water
+- f: dsc-0192
+  w: 1024
+  h: 681
+  c: '#539a9f'
+  cap: Colorful water with minerals
+- f: dsc-0208
+  w: 1024
+  h: 681
+  c: '#68736b'
+  cap: Different minerals produces different colorful water
+- f: dsc-0218
+  w: 1024
+  h: 681
+  c: '#6c99b1'
+  cap: Running volcano
+- f: dsc-0246
+  w: 1024
+  h: 681
+  c: '#405049'
+  cap: Driving back to hotel
+- f: dsc-0256
+  w: 1024
+  h: 681
+  c: '#38706c'
+  cap: A house in heaven
+- f: dsc-0285
+  w: 1024
+  h: 681
+  c: '#80837e'
+  cap: Don’t fall down there， you will disappear in a minute.

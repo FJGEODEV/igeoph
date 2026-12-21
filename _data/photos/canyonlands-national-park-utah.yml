@@ -1,0 +1,42 @@
+# Photos of Canyonlands National Park, Utah. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: dsc-0777
+  w: 679
+  h: 1024
+  c: '#58686c'
+  cap: From blue to red
+- f: dsc-0786
+  w: 1024
+  h: 679
+  c: '#8f5a35'
+  cap: From top to bottom
+- f: dsc-0803
+  w: 1024
+  h: 679
+  c: '#738e9b'
+  cap: Dramatic desert landscape
+- f: dsc-0804
+  w: 1024
+  h: 679
+  c: '#81574f'
+  cap: but beautiful
+- f: dsc-0827
+  w: 1024
+  h: 679
+  c: '#92736c'
+  cap: Erosion
+- f: img-7080
+  w: 1024
+  h: 768
+  c: '#6e6464'
+  cap: OK, that’s why~
+- f: img-7210
+  w: 1024
+  h: 768
+  c: '#5b656f'
+  cap: Another view of Canyonlands National Park
+- f: img-7218
+  w: 1024
+  h: 768
+  c: '#857774'
+  cap: Bear footprint

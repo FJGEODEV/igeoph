@@ -1,0 +1,57 @@
+# Photos of London, England. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0066
+  w: 1024
+  h: 683
+  c: '#9b9b9a'
+  cap: Palace of Westminster
+- f: img-0085
+  w: 1024
+  h: 683
+  c: '#8d8c8a'
+  cap: Westminster Abbey
+- f: img-0157
+  w: 1024
+  h: 683
+  c: '#8e8784'
+  cap: Buckingham Palace
+- f: img-0315
+  w: 1024
+  h: 683
+  c: '#818287'
+  cap: Panorama from London Eye
+- f: img-0475-1
+  w: 1024
+  h: 683
+  c: '#979895'
+  cap: Tower Bridge
+- f: img-7948
+  w: 1024
+  h: 683
+  c: '#6f7374'
+  cap: Nottingham Hill
+- f: img-7964
+  w: 1024
+  h: 683
+  c: '#335674'
+  cap: London Eye
+- f: img-7969
+  w: 1024
+  h: 683
+  c: '#435569'
+  cap: River Thames
+- f: img-8091
+  w: 683
+  h: 1024
+  c: '#8b8b8f'
+  cap: From The Shard
+- f: img-8097
+  w: 1024
+  h: 683
+  c: '#5b6063'
+  cap: Tower Bridge
+- f: img-8124
+  w: 1024
+  h: 683
+  c: '#54514b'
+  cap: Tower of London

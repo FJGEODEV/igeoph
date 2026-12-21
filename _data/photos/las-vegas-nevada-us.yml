@@ -1,0 +1,32 @@
+# Photos of Las Vegas, Nevada. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0053
+  w: 768
+  h: 1024
+  c: '#695b4a'
+  cap: ''
+- f: img-0060
+  w: 1024
+  h: 768
+  c: '#625c53'
+  cap: ''
+- f: img-0080
+  w: 1024
+  h: 768
+  c: '#826d5b'
+  cap: ''
+- f: img-2451
+  w: 1024
+  h: 768
+  c: '#575645'
+  cap: ''
+- f: img-2459
+  w: 1024
+  h: 768
+  c: '#222023'
+  cap: ''
+- f: img-2461
+  w: 1024
+  h: 768
+  c: '#26231e'
+  cap: ''

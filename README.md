@@ -17,7 +17,7 @@ The tool does the following for each photo:
 - Records the camera, lens, exposure and date.
 - Reuses the caption from the old WordPress site when the file name matches (for example `IMG_1719.jpg`).
 
-Running it again on the same folder only adds new files.
+Running it again on the same folder only adds new files. Add `--replace` to re-process photos that are already there, for example to swap the 1024 px archive copies for your full-size originals. Edited captions are kept.
 
 You can find album slugs in `_data/albums.yml`; it's the `slug:` field, which is also the last part of the URL.
 

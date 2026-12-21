@@ -1,0 +1,47 @@
+# Photos of Manchester, England. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0502-1
+  w: 1024
+  h: 683
+  c: '#61474a'
+  cap: Champions League Trophy
+- f: img-0506
+  w: 1024
+  h: 683
+  c: '#826667'
+  cap: Old Trafford Panorama
+- f: img-0518
+  w: 1024
+  h: 683
+  c: '#b5a2a0'
+  cap: Old Trafford
+- f: img-0560
+  w: 1024
+  h: 683
+  c: '#7c4145'
+  cap: Fans from all over the world
+- f: img-0570
+  w: 683
+  h: 1024
+  c: '#81525b'
+  cap: My favorite player
+- f: img-0583
+  w: 1024
+  h: 683
+  c: '#a8a19d'
+  cap: Old Trafford Stadium
+- f: img-0584
+  w: 1024
+  h: 683
+  c: '#949992'
+  cap: Manchester Cathedral
+- f: img-0587
+  w: 683
+  h: 1024
+  c: '#73696c'
+  cap: Downtown Manchester street
+- f: img-0615
+  w: 1024
+  h: 683
+  c: '#8f8c8b'
+  cap: Old Trafford street

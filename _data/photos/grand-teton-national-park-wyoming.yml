@@ -1,0 +1,37 @@
+# Photos of Grand Teton National Park, Wyoming. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: csc-0469
+  w: 1024
+  h: 768
+  c: '#567392'
+  cap: Take a nap
+- f: dsc-0386
+  w: 1024
+  h: 681
+  c: '#465b57'
+  cap: Quiet! Watch out deer
+- f: dsc-0392
+  w: 1024
+  h: 681
+  c: '#524c36'
+  cap: Hi guys, this way~
+- f: dsc-0393
+  w: 1024
+  h: 681
+  c: '#6c7356'
+  cap: Nice to see you!
+- f: dsc-0453
+  w: 681
+  h: 1024
+  c: '#6d6c4e'
+  cap: Jenny Lake Trail
+- f: dsc-0474
+  w: 1024
+  h: 681
+  c: '#1b80b1'
+  cap: Climbing to the top, next time!
+- f: img-7020
+  w: 1024
+  h: 768
+  c: '#417b9e'
+  cap: Lake mountain

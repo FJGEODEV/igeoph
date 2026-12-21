@@ -1,0 +1,57 @@
+# Photos of Arches National Park, Utah. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: csc-0687
+  w: 1024
+  h: 768
+  c: '#346c88'
+  cap: Arches in full view
+- f: dsc-0555
+  w: 1024
+  h: 679
+  c: '#34545a'
+  cap: You may not see it again after 20 years
+- f: dsc-0616
+  w: 1024
+  h: 679
+  c: '#304c5e'
+  cap: Wind erosion
+- f: dsc-0630
+  w: 1024
+  h: 679
+  c: '#34425a'
+  cap: Wind erosion
+- f: dsc-0634
+  w: 1024
+  h: 681
+  c: '#96897d'
+  cap: The eagle eye
+- f: dsc-0643
+  w: 1024
+  h: 681
+  c: '#408ca4'
+  cap: Different kinds of rocks
+- f: dsc-0656
+  w: 1024
+  h: 681
+  c: '#7b5456'
+  cap: Double Arch
+- f: dsc-0689
+  w: 1024
+  h: 679
+  c: '#4d889d'
+  cap: Still hard to achieve
+- f: dsc-0755
+  w: 1024
+  h: 679
+  c: '#7a7c6b'
+  cap: Great hiking trail
+- f: img-7175
+  w: 1024
+  h: 768
+  c: '#5b778c'
+  cap: Some people
+- f: img-7181
+  w: 1024
+  h: 768
+  c: '#4f7088'
+  cap: Westward Journey

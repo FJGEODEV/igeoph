@@ -1,0 +1,47 @@
+# Photos of Charleston, South Carolina. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1028
+  w: 1024
+  h: 683
+  c: '#7e8f8c'
+  cap: French Quarter in Charleston
+- f: img-1043
+  w: 1024
+  h: 683
+  c: '#848c85'
+  cap: Someone
+- f: img-1056
+  w: 1024
+  h: 683
+  c: '#838ea0'
+  cap: Girls
+- f: img-1063
+  w: 1024
+  h: 683
+  c: '#53728d'
+  cap: Seaside
+- f: img-1096
+  w: 1024
+  h: 683
+  c: '#6893c4'
+  cap: Hilton Head Island
+- f: img-1150
+  w: 1024
+  h: 683
+  c: '#829d52'
+  cap: Middleton Place
+- f: img-1251
+  w: 1024
+  h: 683
+  c: '#3d4d3b'
+  cap: Middleton Place
+- f: img-1262
+  w: 1024
+  h: 683
+  c: '#87907b'
+  cap: Old tree, Middleton Place
+- f: img-1307
+  w: 1024
+  h: 683
+  c: '#698184'
+  cap: Middleton Place

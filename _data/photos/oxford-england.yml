@@ -1,0 +1,42 @@
+# Photos of Oxford, England. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-7589
+  w: 1024
+  h: 683
+  c: '#8f8f8f'
+  cap: Oxford Canal
+- f: img-7857
+  w: 1024
+  h: 683
+  c: '#70867b'
+  cap: St. John’s College
+- f: img-7861
+  w: 1024
+  h: 683
+  c: '#929789'
+  cap: St. John’s College
+- f: img-7875
+  w: 1024
+  h: 683
+  c: '#6b7b68'
+  cap: River goes through University of Oxford
+- f: img-7891
+  w: 1024
+  h: 683
+  c: '#606f51'
+  cap: Corner view at University of Oxford
+- f: img-7915
+  w: 1024
+  h: 683
+  c: '#7b858c'
+  cap: Oxford
+- f: img-7922
+  w: 1024
+  h: 683
+  c: '#635341'
+  cap: Hertford Bridge
+- f: img-7923
+  w: 1024
+  h: 683
+  c: '#3a636d'
+  cap: Bodleian Library

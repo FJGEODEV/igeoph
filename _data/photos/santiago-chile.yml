@@ -1,0 +1,47 @@
+# Photos of Santiago, Chile. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0547
+  w: 683
+  h: 1024
+  c: '#848c97'
+  cap: Bless us!
+- f: img-0553
+  w: 1024
+  h: 683
+  c: '#808389'
+  cap: San Cristobal Hill
+- f: img-0569
+  w: 1024
+  h: 683
+  c: '#867a72'
+  cap: Mounted police
+- f: img-0579
+  w: 1024
+  h: 683
+  c: '#7e8180'
+  cap: Downtown
+- f: img-0581
+  w: 683
+  h: 1024
+  c: '#918a89'
+  cap: Catedral Metropolitana de Santiago
+- f: img-0602
+  w: 1024
+  h: 683
+  c: '#765f62'
+  cap: Artists
+- f: img-0617
+  w: 1024
+  h: 683
+  c: '#a5abae'
+  cap: (La Moneda
+- f: img-0647
+  w: 1024
+  h: 683
+  c: '#876f68'
+  cap: Lantern
+- f: img-0677
+  w: 1024
+  h: 683
+  c: '#80715d'
+  cap: A gift from Germany

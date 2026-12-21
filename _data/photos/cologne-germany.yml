@@ -1,0 +1,62 @@
+# Photos of Cologne, Germany. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6377
+  w: 683
+  h: 1024
+  c: '#82868e'
+  cap: Cologne Cathedral
+- f: img-6402
+  w: 1024
+  h: 683
+  c: '#5f4a52'
+  cap: Kids
+- f: img-6405
+  w: 1024
+  h: 683
+  c: '#513841'
+  cap: What are you guys doing?
+- f: img-6410
+  w: 1024
+  h: 683
+  c: '#726968'
+  cap: Another amazing beer bar
+- f: img-6415
+  w: 1024
+  h: 683
+  c: '#675b61'
+  cap: My favorite place
+- f: img-6418
+  w: 1024
+  h: 683
+  c: '#665a65'
+  cap: Bar
+- f: img-6427
+  w: 683
+  h: 1024
+  c: '#6f6a73'
+  cap: Colorful house with church
+- f: img-6428
+  w: 1024
+  h: 683
+  c: '#8b9288'
+  cap: A peaceful afternoon
+- f: img-6445
+  w: 1024
+  h: 683
+  c: '#7a7d87'
+  cap: Rhine River
+- f: img-6454
+  w: 1024
+  h: 683
+  c: '#8a97a2'
+  cap: Hohenzollernbrücke
+- f: img-6461
+  w: 683
+  h: 1024
+  c: '#624d55'
+  cap: Love lock on the Rhine
+- f: img-6469
+  w: 1024
+  h: 683
+  c: '#939292'
+  cap: Cologne train station

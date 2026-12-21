@@ -1,0 +1,47 @@
+# Photos of Cancun, Mexico. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-7246
+  w: 1024
+  h: 683
+  c: '#708a99'
+  cap: Private beach
+- f: img-7256
+  w: 1024
+  h: 683
+  c: '#606b6e'
+  cap: Private beach
+- f: img-7303
+  w: 1024
+  h: 683
+  c: '#6698b8'
+  cap: History is locked here
+- f: img-7308
+  w: 1024
+  h: 683
+  c: '#9ca6b0'
+  cap: Vacation house
+- f: img-7331
+  w: 1024
+  h: 683
+  c: '#b5a791'
+  cap: Lizard
+- f: img-7334
+  w: 1024
+  h: 683
+  c: '#4991b6'
+  cap: When dream comes true…
+- f: img-7338
+  w: 1024
+  h: 683
+  c: '#4899c8'
+  cap: White beach with blue ocean~
+- f: img-7347
+  w: 1024
+  h: 683
+  c: '#4180b3'
+  cap: Caribbean Sea
+- f: img-7348
+  w: 1024
+  h: 683
+  c: '#49a1d9'
+  cap: The most beautiful place of Cancun

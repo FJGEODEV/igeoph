@@ -5,7 +5,7 @@
   --acc:#e8b46a; --acc2:#7fc8c2;
   --serif:"Cormorant Garamond",Georgia,serif; --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --rh:300px; --gap:8px; --max:1320px;
+  --rh:235px; --gap:8px; --max:1320px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}

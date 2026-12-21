@@ -1,0 +1,62 @@
+# Photos of Glacier National Park, Montana. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-5572
+  w: 1024
+  h: 683
+  c: '#376d89'
+  cap: Another hiking trail
+- f: img-5599
+  w: 1024
+  h: 683
+  c: '#677483'
+  cap: Hiking along ice trail
+- f: img-5613
+  w: 1024
+  h: 683
+  c: '#4a6e6f'
+  cap: Melted ice
+- f: img-5621
+  w: 1024
+  h: 683
+  c: '#518aaa'
+  cap: The view from top
+- f: img-5624
+  w: 1024
+  h: 683
+  c: '#466c7b'
+  cap: Peaceful
+- f: img-5661
+  w: 1024
+  h: 683
+  c: '#67743d'
+  cap: Hello there!
+- f: img-5694
+  w: 1024
+  h: 683
+  c: '#496a71'
+  cap: Wonderful
+- f: img-5739
+  w: 1024
+  h: 683
+  c: '#5c6040'
+  cap: Bear grass
+- f: img-5757
+  w: 1024
+  h: 683
+  c: '#476867'
+  cap: Eight hours trail
+- f: img-5809
+  w: 1024
+  h: 683
+  c: '#62686a'
+  cap: Glacier ruins
+- f: img-5893
+  w: 1024
+  h: 683
+  c: '#278aa8'
+  cap: Green lake with pine tree
+- f: img-5937
+  w: 1024
+  h: 683
+  c: '#1b79a3'
+  cap: The most classic view

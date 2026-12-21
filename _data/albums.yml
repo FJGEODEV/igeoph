@@ -6,14 +6,14 @@
   path: /gallery/europe/amsterdam-the-netherlands/
   lat: 52.37
   lon: 4.9
-  cover: ''
+  cover: img-6223
 - slug: brussels-belgium
   title: Brussels, Belgium
   region: europe
   path: /gallery/europe/brussels-belgium/
   lat: 50.85
   lon: 4.35
-  cover: ''
+  cover: img-6512
 - slug: budapest-hungary
   title: Budapest, Hungary
   region: europe
@@ -27,28 +27,28 @@
   path: /gallery/europe/cologne-germany/
   lat: 50.94
   lon: 6.96
-  cover: ''
+  cover: img-6402
 - slug: dublin-ireland
   title: Dublin, Ireland
   region: europe
   path: /gallery/europe/dublin-ireland/
   lat: 53.35
   lon: -6.26
-  cover: ''
+  cover: img-8155
 - slug: edinburgh-scotland
   title: Edinburgh, Scotland
   region: europe
   path: /gallery/europe/edinburgh-scotland/
   lat: 55.95
   lon: -3.19
-  cover: ''
+  cover: img-8230
 - slug: florence-italy
   title: Florence, Italy
   region: europe
   path: /gallery/europe/florence-italy/
   lat: 43.77
   lon: 11.26
-  cover: ''
+  cover: img-2859-2
 - slug: hallstatt-austria
   title: Hallstatt, Austria
   region: europe
@@ -62,21 +62,21 @@
   path: /gallery/europe/london-british/
   lat: 51.51
   lon: -0.13
-  cover: ''
+  cover: img-0066
 - slug: manchester
   title: Manchester, England
   region: europe
   path: /gallery/europe/manchester/
   lat: 53.48
   lon: -2.24
-  cover: ''
+  cover: img-0502-1
 - slug: milan-italy
   title: Milan, Italy
   region: europe
   path: /gallery/europe/milan-italy/
   lat: 45.46
   lon: 9.19
-  cover: ''
+  cover: img-2617-2
 - slug: munich
   title: Munich, Germany
   region: europe
@@ -90,14 +90,14 @@
   path: /gallery/europe/oxford-england/
   lat: 51.75
   lon: -1.26
-  cover: ''
+  cover: img-7589
 - slug: paris-france
   title: Paris, France
   region: europe
   path: /gallery/europe/paris-france/
   lat: 48.86
   lon: 2.35
-  cover: ''
+  cover: img-1725-2
 - slug: prague-czech
   title: Prague, Czech
   region: europe
@@ -111,7 +111,7 @@
   path: /gallery/europe/rome-italy/
   lat: 41.9
   lon: 12.5
-  cover: ''
+  cover: img-3039-2
 - slug: salzburg
   title: Salzburg, Austria
   region: europe
@@ -132,186 +132,186 @@
   path: /gallery/middle-east/dubai-uae/
   lat: 25.2
   lon: 55.27
-  cover: ''
+  cover: img-8085
 - slug: charleston-south-carolina
   title: Charleston, South Carolina
   region: north-america
   path: /gallery/north-america/charleston-south-carolina/
   lat: 32.78
   lon: -79.93
-  cover: ''
+  cover: img-1028
 - slug: hawaii
   title: Hawaii
   region: north-america
   path: /gallery/north-america/hawaii/
   lat: 20.8
   lon: -156.33
-  cover: ''
+  cover: img-8542-meitu-17
 - slug: key-west-florida
   title: Key West, Florida
   region: north-america
   path: /gallery/north-america/key-west-florida/
   lat: 24.56
   lon: -81.78
-  cover: ''
+  cover: img-4630
 - slug: las-vegas-nevada-us
   title: Las Vegas, Nevada
   region: north-america
   path: /gallery/north-america/las-vegas-nevada-us/
   lat: 36.17
   lon: -115.14
-  cover: ''
+  cover: img-0060
 - slug: leavenworth-washington
   title: Leavenworth, Washington
   region: north-america
   path: /gallery/north-america/leavenworth-washington/
   lat: 47.6
   lon: -120.66
-  cover: ''
+  cover: img-0002
 - slug: seattle-us
   title: Seattle, Washington
   region: north-america
   path: /gallery/north-america/seattle-us/
   lat: 47.61
   lon: -122.33
-  cover: ''
+  cover: img-1816
 - slug: vancouver-canada
   title: Vancouver, British Columbia
   region: north-america
   path: /gallery/north-america/vancouver-canada/
   lat: 49.28
   lon: -123.12
-  cover: ''
+  cover: img-2022
 - slug: washington-d-c
   title: Washington, D.C.
   region: north-america
   path: /gallery/north-america/washington-d-c/
   lat: 38.9
   lon: -77.04
-  cover: ''
+  cover: img-2708
 - slug: buenos-aires-argentina
   title: Buenos Aires, Argentina
   region: south-america
   path: /gallery/south-america/buenos-aires-argentina/
   lat: -34.6
   lon: -58.38
-  cover: ''
+  cover: img-0704
 - slug: cancun-mexico
   title: Cancun, Mexico
   region: south-america
   path: /gallery/south-america/cancun-mexico/
   lat: 21.16
   lon: -86.85
-  cover: ''
+  cover: img-7246
 - slug: costa-rica
   title: Costa Rica
   region: south-america
   path: /gallery/south-america/costa-rica/
   lat: 9.75
   lon: -83.75
-  cover: ''
+  cover: img-9369
 - slug: cusco-peru
   title: Cusco, Peru
   region: south-america
   path: /gallery/south-america/cusco-peru/
   lat: -13.53
   lon: -71.97
-  cover: ''
+  cover: img-0088
 - slug: lima
   title: Lima, Peru
   region: south-america
   path: /gallery/south-america/lima/
   lat: -12.05
   lon: -77.04
-  cover: ''
+  cover: img-0471
 - slug: peru
   title: Machu Picchu, Peru
   region: south-america
   path: /gallery/south-america/peru/
   lat: -13.16
   lon: -72.55
-  cover: ''
+  cover: img-0182
 - slug: mexico-city-mexico
   title: Mexico City, Mexico
   region: south-america
   path: /gallery/south-america/mexico-city-mexico/
   lat: 19.43
   lon: -99.13
-  cover: ''
+  cover: img-1033
 - slug: santiago-chile
   title: Santiago, Chile
   region: south-america
   path: /gallery/south-america/santiago-chile/
   lat: -33.45
   lon: -70.67
-  cover: ''
+  cover: img-0553
 - slug: antelope-canyon-arizona
   title: Antelope Canyon, Arizona
   region: national-parks
   path: /national-park-gallery/antelope-canyon-arizona/
   lat: 36.86
   lon: -111.37
-  cover: ''
+  cover: img-6927
 - slug: arches-national-park-utah
   title: Arches National Park, Utah
   region: national-parks
   path: /national-park-gallery/arches-national-park-utah/
   lat: 38.73
   lon: -109.59
-  cover: ''
+  cover: csc-0687
 - slug: canyonlands-national-park-utah
   title: Canyonlands National Park, Utah
   region: national-parks
   path: /national-park-gallery/canyonlands-national-park-utah/
   lat: 38.33
   lon: -109.88
-  cover: ''
+  cover: dsc-0786
 - slug: death-valley-national-park-nevada
   title: Death Valley National Park, Nevada
   region: national-parks
   path: /national-park-gallery/death-valley-national-park-nevada/
   lat: 36.51
   lon: -117.08
-  cover: ''
+  cover: img-6730
 - slug: glacier-national-park
   title: Glacier National Park, Montana
   region: national-parks
   path: /national-park-gallery/glacier-national-park/
   lat: 48.76
   lon: -113.79
-  cover: ''
+  cover: img-5572
 - slug: grand-teton-national-park-wyoming
   title: Grand Teton National Park, Wyoming
   region: national-parks
   path: /national-park-gallery/grand-teton-national-park-wyoming/
   lat: 43.79
   lon: -110.68
-  cover: ''
+  cover: csc-0469
 - slug: mount-rainier-national-park-seattle
   title: Mount Rainier National Park, Seattle
   region: national-parks
   path: /national-park-gallery/mount-rainier-national-park-seattle/
   lat: 46.85
   lon: -121.76
-  cover: ''
+  cover: img-3132
 - slug: white-sands-national-monument-new-mexico
   title: White Sands National Monument, New Mexico
   region: national-parks
   path: /national-park-gallery/white-sands-national-monument-new-mexico/
   lat: 32.78
   lon: -106.17
-  cover: ''
+  cover: 100-3713
 - slug: yellowstone-national-park-wyoming
   title: Yellowstone National Park, Wyoming
   region: national-parks
   path: /national-park-gallery/yellowstone-national-park-wyoming/
   lat: 44.43
   lon: -110.59
-  cover: ''
+  cover: dsc-0105
 - slug: zion-national-park-utah
   title: Zion National Park, Utah
   region: national-parks
   path: /national-park-gallery/zion-national-park-utah/
   lat: 37.3
   lon: -113.03
-  cover: ''
+  cover: img-6867

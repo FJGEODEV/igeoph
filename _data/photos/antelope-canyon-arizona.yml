@@ -1,0 +1,57 @@
+# Photos of Antelope Canyon, Arizona. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6927
+  w: 1024
+  h: 683
+  c: '#a17769'
+  cap: The road to Antelope Canyon
+- f: img-6938
+  w: 1024
+  h: 683
+  c: '#a2817a'
+  cap: Wired rocks
+- f: img-6940
+  w: 683
+  h: 1024
+  c: '#ce9576'
+  cap: The back of Antelope Canyon
+- f: img-6943
+  w: 683
+  h: 1024
+  c: '#a75536'
+  cap: Antelope Canyon
+- f: img-6949
+  w: 683
+  h: 1024
+  c: '#a6441f'
+  cap: Tse bighanilini
+- f: img-6953
+  w: 683
+  h: 1024
+  c: '#893416'
+  cap: Antelope Canyon
+- f: img-6955
+  w: 1024
+  h: 683
+  c: '#9a401d'
+  cap: Antelope Canyon
+- f: img-6977
+  w: 683
+  h: 1024
+  c: '#642c1a'
+  cap: Antelope Canyon
+- f: img-7083
+  w: 683
+  h: 1024
+  c: '#301e15'
+  cap: Shadow man
+- f: img-7148
+  w: 1024
+  h: 683
+  c: '#c07a62'
+  cap: The entrance of Antelope Canyon
+- f: img-7247
+  w: 1024
+  h: 683
+  c: '#8e766f'
+  cap: Horseshoe Bend

@@ -1,0 +1,32 @@
+# Photos of Zion National Park, Utah. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6867
+  w: 1024
+  h: 683
+  c: '#978074'
+  cap: Even road is red
+- f: img-6881
+  w: 1024
+  h: 683
+  c: '#af9973'
+  cap: All over the red rocks
+- f: img-6899
+  w: 1024
+  h: 683
+  c: '#9d8d51'
+  cap: Let’s prepare for hiking
+- f: img-6913
+  w: 1024
+  h: 683
+  c: '#615931'
+  cap: Gorgeous scene
+- f: img-6915
+  w: 1024
+  h: 683
+  c: '#5b4f30'
+  cap: Hiking trail
+- f: img-6926
+  w: 683
+  h: 1024
+  c: '#7b6a52'
+  cap: It is still walkable.

@@ -1,0 +1,47 @@
+# Photos of Mount Rainier National Park, Seattle. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-3132
+  w: 1024
+  h: 683
+  c: '#4487a3'
+  cap: Pine tree all over the hill
+- f: img-3136
+  w: 1024
+  h: 683
+  c: '#506f90'
+  cap: It was August, but still snow
+- f: img-3149
+  w: 1024
+  h: 683
+  c: '#8f9696'
+  cap: Remember who you are!
+- f: img-3172
+  w: 1024
+  h: 683
+  c: '#618493'
+  cap: Keep going, never stop!
+- f: img-3227
+  w: 1024
+  h: 683
+  c: '#8b90a4'
+  cap: Glacier with waterfall
+- f: img-3251
+  w: 1024
+  h: 683
+  c: '#52759c'
+  cap: Famous mountain in Seattle
+- f: img-3255
+  w: 1024
+  h: 683
+  c: '#688197'
+  cap: A trail to hike
+- f: img-3293
+  w: 1024
+  h: 683
+  c: '#b4c3c0'
+  cap: Panorama point
+- f: img-3347
+  w: 1024
+  h: 683
+  c: '#bac0ce'
+  cap: Getting tired

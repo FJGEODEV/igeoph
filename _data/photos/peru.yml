@@ -1,0 +1,37 @@
+# Photos of Machu Picchu, Peru. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-0182
+  w: 1024
+  h: 683
+  c: '#aeb8a0'
+  cap: Machu Picchu and red jacket
+- f: img-0218
+  w: 683
+  h: 1024
+  c: '#b8bfb5'
+  cap: To be here, take 7 hours long flight, then 1 hour short flight, taxi 30 mins, train 3 hours, bus 30 mins.
+- f: img-0290
+  w: 1024
+  h: 683
+  c: '#aeb69e'
+  cap: Machu Picchu
+- f: img-0294
+  w: 1024
+  h: 683
+  c: '#8d8a7d'
+  cap: Machu Picchu
+- f: img-0314
+  w: 1024
+  h: 683
+  c: '#a0a293'
+  cap: Alpaca
+- f: img-0317
+  w: 683
+  h: 1024
+  c: '#b2b99d'
+  cap: 'Alpaca: ” Welcome!”'
+- f: img-0333
+  w: 1024
+  h: 683
+  c: '#aaa997'
+  cap: Machu Picchu and me
