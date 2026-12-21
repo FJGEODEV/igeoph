@@ -1,0 +1,21 @@
+{%- assign a = include.album -%}
+{%- assign ps = site.data.photos[a.slug] -%}
+{%- assign n = ps | size -%}
+{%- assign bits = a.title | split: ", " -%}
+{%- assign rg = site.regions | where: "key", a.region | first -%}
+<a class="card{% if n == 0 %} card--empty{% endif %} reveal" href="{{ a.path }}" data-region="{{ a.region }}">
+  <div class="card-img">
+  {%- if n > 0 -%}
+    {%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}
+    <img src="/photos/{{ a.slug }}/t/{{ cp.f }}.webp" alt="{{ a.title }}" loading="lazy" decoding="async" style="background:{{ cp.c }}">
+  {%- else -%}
+    <svg class="card-topo" viewBox="0 0 200 150" preserveAspectRatio="none" aria-hidden="true">{% assign seed = a.lat | times: 7 | abs | modulo: 40 %}{% for k in (1..7) %}<path d="M-10 {{ k | times: 20 | plus: seed | modulo: 150 }} C 50 {{ k | times: 20 | minus: 30 | plus: seed | modulo: 150 }}, 120 {{ k | times: 20 | plus: 25 | plus: seed | modulo: 150 }}, 210 {{ k | times: 20 | plus: seed | modulo: 150 }}"/>{% endfor %}</svg>
+    <span class="card-soon">photos coming soon</span>
+  {%- endif -%}
+    <span class="card-geo">{{ a.lat | abs | round: 2 }}°{% if a.lat < 0 %}S{% else %}N{% endif %} · {{ a.lon | abs | round: 2 }}°{% if a.lon < 0 %}W{% else %}E{% endif %}</span>
+  </div>
+  <div class="card-meta">
+    <h3>{{ bits | first }}</h3>
+    <p>{% if bits.size > 1 %}{{ bits | last }}{% else %}{{ rg.label }}{% endif %}{% if n > 0 %} · {{ n }} photo{% if n != 1 %}s{% endif %}{% endif %}{% if a.year %} · {{ a.year }}{% endif %}</p>
+  </div>
+</a>

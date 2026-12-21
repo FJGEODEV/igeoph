@@ -1,0 +1,5 @@
+{%- assign po = include.post -%}{%- assign a = site.data.albums | where: "slug", po.albums[0] | first -%}{%- assign ps = site.data.photos[a.slug] -%}{%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}
+<a class="post reveal" href="{{ po.url }}">
+  <div class="post-img">{% if cp %}<img src="/photos/{{ a.slug }}/t/{{ cp.f }}.webp" alt="" loading="lazy" style="background:{{ cp.c }}">{% endif %}</div>
+  <div class="post-body"><time>{{ po.date | date: "%B %Y" }}</time><h3>{{ po.title }}</h3><p>{{ po.content | strip_html | truncate: 110 }}</p></div>
+</a>

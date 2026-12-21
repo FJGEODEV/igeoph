@@ -1,0 +1,5 @@
+{%- comment -%} album cards: albums with photos first, then "coming soon" {%- endcomment -%}
+<div class="cards" id="cards">
+{%- for a in include.albums -%}{%- assign n = site.data.photos[a.slug] | size -%}{%- if n > 0 -%}{% include card.html album=a %}{%- endif -%}{%- endfor -%}
+{%- for a in include.albums -%}{%- assign n = site.data.photos[a.slug] | size -%}{%- if n == 0 -%}{% include card.html album=a %}{%- endif -%}{%- endfor -%}
+</div>

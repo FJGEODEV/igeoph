@@ -1,0 +1,54 @@
+---
+layout: default
+map: true
+body_class: home
+---
+{%- comment -%} hero slideshow: photos marked feat:true, otherwise the first two landscape photos of each album {%- endcomment -%}
+{%- assign total = 0 -%}{%- assign places = 0 -%}
+<script>window.HERO=[{%- assign first = true -%}{%- for a in site.data.albums -%}{%- assign ps = site.data.photos[a.slug] -%}{%- assign n = ps | size -%}{%- assign total = total | plus: n -%}{%- if n > 0 -%}{%- assign places = places | plus: 1 -%}{%- assign fe = ps | where: "feat", true -%}{%- if fe.size == 0 -%}{%- assign fe = ps | where_exp: "p", "p.w > p.h" -%}{%- assign fe = fe | slice: 0, 2 -%}{%- endif -%}{%- for p in fe -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"src":"/photos/{{ a.slug }}/{{ p.f }}.webp","c":"{{ p.c }}","cap":{{ p.cap | default: "" | jsonify }},"t":{{ a.title | jsonify }},"p":"{{ a.path }}"}{%- endfor -%}{%- endif -%}{%- endfor -%}];</script>
+{% include mapdata.html albums=site.data.albums %}
+
+<section class="hero" id="hero">
+  <canvas class="hero-topo" id="topo" aria-hidden="true"></canvas>
+  <div class="hero-slides" id="slides" aria-hidden="true"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <p class="kicker">igeoph · travel &amp; landscape photography</p>
+    <h1>Fan's<br><em>Photography</em> World</h1>
+    <p class="hero-sub">{{ site.tagline }} — {{ site.data.albums | size }} places across Europe, the Americas and the Middle East, from old-town streets to the canyons of the American West.</p>
+    <div class="hero-cta"><a class="btn" href="#places">Explore places</a><a class="btn btn-ghost" href="#map">Open the map</a></div>
+  </div>
+  <a class="hero-caption" id="hero-cap" href="#places"></a>
+  <a class="hero-down" href="#map" aria-label="Scroll down"><span></span></a>
+</section>
+
+<section class="sec sec-map" id="map">
+  <div class="sec-head reveal">
+    <p class="kicker">Where I've been</p>
+    <h2>A map of places &amp; light</h2>
+    <p>Every pin is an album. Hover to preview, click to step inside.</p>
+  </div>
+  <div class="map reveal" id="worldmap" data-fit="world"></div>
+</section>
+
+<section class="sec" id="places">
+  <div class="sec-head reveal">
+    <p class="kicker">Galleries</p>
+    <h2>Places</h2>
+  </div>
+  <div class="chips reveal" id="chips">
+    <button class="chip on" data-r="all">All</button>
+    {%- for r in site.regions -%}{%- assign rn = site.data.albums | where: "region", r.key | size -%}{%- if rn > 0 -%}<button class="chip" data-r="{{ r.key }}">{{ r.label }} <small>{{ rn }}</small></button>{%- endif -%}{%- endfor -%}
+  </div>
+  {% include grid.html albums=site.data.albums %}
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="sec" id="journal">
+  <div class="sec-head reveal"><p class="kicker">Notes from the road</p><h2>Journal</h2></div>
+  <div class="posts">
+  {% for post in site.posts limit: 3 %}{% include postcard.html post=post %}{% endfor %}
+  </div>
+  <p class="center reveal"><a class="btn btn-ghost" href="/world/blog/">All journal entries</a></p>
+</section>
+{% endif %}

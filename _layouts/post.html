@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<header class="phead">
+  <canvas class="hero-topo" id="topo" aria-hidden="true"></canvas>
+  <div class="phead-in">
+    <nav class="crumbs"><a href="/">Home</a><span>/</span><a href="/world/blog/">Journal</a></nav>
+    <h1>{{ page.title }}</h1>
+    <p class="mono">{{ page.date | date: "%B %-d, %Y" }}</p>
+  </div>
+</header>
+<article class="prose">
+  {{ content }}
+  {% if page.external %}<p><a class="btn btn-ghost" href="{{ page.external }}" rel="noopener">Read the full travelogue on Qyer ↗</a></p>{% endif %}
+</article>
+{% if page.albums %}
+<section class="sec sec-tight">
+  <div class="sec-head"><p class="kicker">Albums from this trip</p></div>
+  {%- assign list = "" | split: "" -%}{%- for s in page.albums -%}{%- assign x = site.data.albums | where: "slug", s | first -%}{%- if x -%}{%- assign list = list | push: x -%}{%- endif -%}{%- endfor -%}
+  {% include grid.html albums=list %}
+</section>
+{% endif %}

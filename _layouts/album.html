@@ -1,0 +1,63 @@
+---
+layout: default
+map: true
+body_class: album-page
+---
+{%- assign a = site.data.albums | where: "slug", page.slug | first -%}
+{%- assign ps = site.data.photos[a.slug] -%}{%- assign n = ps | size -%}
+{%- assign rg = site.regions | where: "key", a.region | first -%}
+{%- assign bits = a.title | split: ", " -%}
+{%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}
+<header class="ahead{% if n == 0 %} ahead--empty{% endif %}">
+  {% if cp %}<div class="ahead-bg" style="background-color:{{ cp.c }};background-image:url('/photos/{{ a.slug }}/{{ cp.f }}.webp')"></div>{% else %}<canvas class="hero-topo" id="topo" aria-hidden="true"></canvas>{% endif %}
+  <div class="ahead-shade"></div>
+  <div class="ahead-in">
+    <nav class="crumbs"><a href="/">Home</a><span>/</span>{% if a.region != "national-parks" %}<a href="/gallery/">City Gallery</a><span>/</span>{% endif %}<a href="{{ rg.path }}">{{ rg.label }}</a></nav>
+    <h1>{{ bits | first }}</h1>
+    <p class="ahead-sub">{% if bits.size > 1 %}{{ bits | last }} · {% endif %}<span class="mono">{{ a.lat | abs | round: 2 }}°{% if a.lat < 0 %}S{% else %}N{% endif %} {{ a.lon | abs | round: 2 }}°{% if a.lon < 0 %}W{% else %}E{% endif %}</span>{% if n > 0 %} · {{ n }} photo{% if n != 1 %}s{% endif %}{% endif %}{% if a.year %} · {{ a.year }}{% endif %}</p>
+    {% if a.blurb %}<p class="ahead-blurb">{{ a.blurb }}</p>{% endif %}
+  </div>
+</header>
+
+<section class="sec sec-tight">
+{% if n > 0 %}
+  <div class="jg" id="jg">
+  {%- for p in ps -%}
+    {%- assign r = p.w | times: 1.0 | divided_by: p.h -%}
+    <a class="jg-i" href="/photos/{{ a.slug }}/{{ p.f }}.webp" style="--r:{{ r | round: 4 }};background:{{ p.c }}" data-cap="{{ p.cap | escape }}" data-exif="{{ p.cam | escape }}{% if p.lens %} · {{ p.lens | escape }}{% endif %}{% if p.exp %} · {{ p.exp }}{% endif %}{% if p.date %} · {{ p.date | date: '%b %-d, %Y' }}{% endif %}">
+      <img src="/photos/{{ a.slug }}/t/{{ p.f }}.webp" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.cap | default: a.title | escape }}" loading="lazy" decoding="async">
+      {% if p.cap != "" %}<span class="jg-cap">{{ p.cap }}</span>{% endif %}
+    </a>
+  {%- endfor -%}
+    <i class="jg-fill"></i>
+  </div>
+{% else %}
+  <div class="empty reveal">
+    <h2>Photos coming soon</h2>
+    <p>This album is being re-developed from the archive. Check back shortly.</p>
+  </div>
+{% endif %}
+
+{%- assign related = "" | split: "" -%}
+{%- for po in site.posts -%}{%- if po.albums contains a.slug -%}{%- assign related = related | push: po -%}{%- endif -%}{%- endfor -%}
+{% if related.size > 0 %}
+  <div class="sec-head reveal" style="margin-top:64px"><p class="kicker">From the journal</p></div>
+  <div class="posts">{% for po in related %}{% include postcard.html post=po %}{% endfor %}</div>
+{% endif %}
+
+  {%- assign sib = site.data.albums | where: "region", a.region -%}
+  {%- for s in sib -%}{%- if s.slug == a.slug -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- assign last = sib.size | minus: 1 -%}
+  {%- if i == 0 -%}{%- assign prev = sib[last] -%}{%- else -%}{%- assign pi = i | minus: 1 -%}{%- assign prev = sib[pi] -%}{%- endif -%}
+  {%- if i == last -%}{%- assign next = sib[0] -%}{%- else -%}{%- assign ni = i | plus: 1 -%}{%- assign next = sib[ni] -%}{%- endif -%}
+  {% if sib.size > 1 %}
+  <nav class="pn">
+    <a href="{{ prev.path }}"><small>← previous</small><span>{{ prev.title }}</span></a>
+    <a href="{{ rg.path }}" class="pn-mid">All {{ rg.label }}</a>
+    <a href="{{ next.path }}" class="pn-r"><small>next →</small><span>{{ next.title }}</span></a>
+  </nav>
+  {% endif %}
+  {% assign here = site.data.albums | where: "slug", a.slug %}
+  {% include mapdata.html albums=here %}
+  <div class="map map-sm reveal" id="worldmap" data-fit="pins" data-zoom="5"></div>
+</section>

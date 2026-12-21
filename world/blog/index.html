@@ -1,0 +1,7 @@
+---
+layout: page
+title: Journal
+wide: true
+---
+<p class="lede">Travel notes, mostly in Chinese, written after each trip.</p>
+<div class="posts">{% for post in site.posts %}{% include postcard.html post=post %}{% endfor %}</div>

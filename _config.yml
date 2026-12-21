@@ -1,0 +1,28 @@
+title: "Fan's Photography World"
+tagline: "Places, light and the shape of the Earth"
+description: "Travel and landscape photography by Fan Jiang — cities of Europe and the Americas and the national parks of the American West."
+author: Fan Jiang
+url: "https://igeoph.com"
+baseurl: ""
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+collections:
+  albums:
+    output: true
+defaults:
+  - scope: {type: albums}
+    values: {layout: album}
+  - scope: {type: posts}
+    values: {layout: post}
+regions:
+  - {key: europe,         label: Europe,          path: /gallery/europe/}
+  - {key: north-america,  label: North America,   path: /gallery/north-america/}
+  - {key: south-america,  label: Latin America,   path: /gallery/south-america/}
+  - {key: middle-east,    label: Middle East,     path: /gallery/middle-east/}
+  - {key: asia,           label: Asia,            path: /gallery/asia/}
+  - {key: national-parks, label: National Parks,  path: /national-park-gallery/}
+links:
+  research: https://jiangfan.us
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, .jekyll-cache]
