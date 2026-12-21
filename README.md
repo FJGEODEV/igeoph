@@ -5,7 +5,7 @@ This is a static photo gallery hosted for free on GitHub Pages. GitHub rebuilds 
 ## Add photos to an album (the usual job)
 
 ```bash
-cd ~/RESEARCH/igeoph-site
+cd ~/RESEARCH/websites/igeoph-site
 python tools/add_photos.py ~/Pictures/Paris  paris-france   # folder of JPG/PNG/HEIC, then album slug
 cd site && git add -A && git commit -m "Paris photos" && git push
 ```
