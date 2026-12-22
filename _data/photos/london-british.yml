@@ -1,5 +1,68 @@
 # Photos of London, England. Edit 'cap' to change captions; set 'feat: true'
 # to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-9216
+  w: 1536
+  h: 2048
+  c: '#896766'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/121s · ISO 64
+  date: '2022-06-02'
+- f: img-9218
+  w: 2048
+  h: 1536
+  c: '#6f90aa'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/5917s · ISO 32
+  date: '2022-06-02'
+- f: img-9220
+  w: 2048
+  h: 1365
+  c: '#43251c'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/10 · 7.4s · ISO 125
+  date: '2022-06-02'
+- f: img-9233
+  w: 2048
+  h: 1359
+  c: '#5f7eb6'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/10 · 6.6s · ISO 125
+  date: '2022-06-02'
+- f: img-9234
+  w: 2048
+  h: 1365
+  c: '#8a97a9'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/10 · 3.6s · ISO 125
+  date: '2022-06-02'
+- f: img-9235
+  w: 2048
+  h: 1365
+  c: '#a39999'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 135mm · f/4 · 1/1000s · ISO 500
+  date: '2022-06-02'
+- f: img-9252
+  w: 1536
+  h: 2048
+  c: '#746b77'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/1067s · ISO 32
+  date: '2022-06-02'
 - f: img-0066
   w: 1024
   h: 683

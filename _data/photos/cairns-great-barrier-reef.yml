@@ -1,0 +1,80 @@
+# Photos of Cairns & the Great Barrier Reef, Australia. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a2602
+  w: 2048
+  h: 1365
+  c: '#70a0b8'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/400s · ISO 100
+  date: '2026-07-03'
+- f: 3f1a2877
+  w: 2048
+  h: 1365
+  c: '#777875'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/3.5 · 1/125s · ISO 100
+  date: '2026-07-04'
+- f: img-7651
+  w: 1152
+  h: 2048
+  c: '#4b9fa9'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/4237s · ISO 80
+  date: '2026-07-04'
+- f: 3f1a2963
+  w: 1365
+  h: 2048
+  c: '#8f9b53'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 158mm · f/5 · 1/500s · ISO 100
+  date: '2026-07-05'
+- f: img-7733
+  w: 1536
+  h: 2048
+  c: '#7e8175'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/660s · ISO 80
+  date: '2026-07-05'
+- f: img-7870
+  w: 1536
+  h: 2048
+  c: '#7d847a'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/1312s · ISO 20
+  date: '2026-07-05'
+- f: snapshot-202607185-170709
+  w: 1152
+  h: 2048
+  c: '#96adba'
+  cap: ''
+  cam: Arashi Vision
+- f: snapshot-202607185-170720
+  w: 1152
+  h: 2048
+  c: '#355e79'
+  cap: ''
+  cam: Arashi Vision
+- f: snapshot-202607185-170766
+  w: 1152
+  h: 2048
+  c: '#748b9e'
+  cap: ''
+  cam: Arashi Vision
+- f: snapshot-202607185-170780
+  w: 1152
+  h: 2048
+  c: '#7aa4b5'
+  cap: ''
+  cam: Arashi Vision

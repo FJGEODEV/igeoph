@@ -1,0 +1,128 @@
+# Photos of Los Cabos, Mexico. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-9581
+  w: 1536
+  h: 2048
+  c: '#527dae'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/1410s · ISO 20
+  date: '2023-11-20'
+- f: img-9609
+  w: 2048
+  h: 1536
+  c: '#6f6f6c'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/101s · ISO 20
+  date: '2023-11-20'
+- f: 3f1a2920
+  w: 2048
+  h: 1365
+  c: '#88837d'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2023-11-21'
+- f: 3f1a2932
+  w: 1365
+  h: 2048
+  c: '#59503c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/10 · 1/1000s · ISO 100
+  date: '2023-11-21'
+- f: 3f1a2954
+  w: 2048
+  h: 1365
+  c: '#9c8b64'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2023-11-21'
+- f: img-9835
+  w: 1536
+  h: 2048
+  c: '#7b7674'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back dual camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/264s · ISO 25
+  date: '2023-11-22'
+- f: 3f1a3004
+  w: 2048
+  h: 1365
+  c: '#73828f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 64mm · f/7.1 · 1/400s · ISO 100
+  date: '2023-11-23'
+- f: 3f1a3108
+  w: 2048
+  h: 1365
+  c: '#848483'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 153mm · f/5 · 1/500s · ISO 100
+  date: '2023-11-23'
+- f: img-9855
+  w: 2048
+  h: 1536
+  c: '#89959f'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/10989s · ISO 32
+  date: '2023-11-23'
+- f: img-9889
+  w: 1536
+  h: 2048
+  c: '#747677'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 1.54mm f/2.4
+  exp: 2mm · f/2.4 · 1/241s · ISO 25
+  date: '2023-11-23'
+- f: img-9906
+  w: 2048
+  h: 1536
+  c: '#6084a9'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/1011s · ISO 32
+  date: '2023-11-23'
+- f: img-9914
+  w: 2048
+  h: 1536
+  c: '#616767'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/17s · ISO 1000
+  date: '2023-11-23'
+- f: img-9934
+  w: 2048
+  h: 1536
+  c: '#707675'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/887s · ISO 32
+  date: '2023-11-24'
+- f: img-9937
+  w: 2048
+  h: 1536
+  c: '#8f9088'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/396s · ISO 20
+  date: '2023-11-24'

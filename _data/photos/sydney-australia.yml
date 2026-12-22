@@ -1,0 +1,191 @@
+# Photos of Sydney, Australia. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a2115
+  w: 2048
+  h: 1365
+  c: '#928c8a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2026-06-28'
+- f: 3f1a2129
+  w: 2048
+  h: 1365
+  c: '#a6a7aa'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 124mm · f/5.6 · 1/500s · ISO 100
+  date: '2026-06-28'
+- f: img-6766
+  w: 1536
+  h: 2048
+  c: '#969594'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/920s · ISO 100
+  date: '2026-06-29'
+- f: img-6767
+  w: 1536
+  h: 2048
+  c: '#908e8e'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/607s · ISO 80
+  date: '2026-06-29'
+- f: img-6864
+  w: 2048
+  h: 1536
+  c: '#838e9b'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/2703s · ISO 80
+  date: '2026-06-29'
+- f: img-6882
+  w: 1536
+  h: 2048
+  c: '#6e4833'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/50s · ISO 800
+  date: '2026-06-29'
+- f: img-6896
+  w: 1536
+  h: 2048
+  c: '#857e75'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/11905s · ISO 100
+  date: '2026-06-29'
+- f: img-6925
+  w: 1536
+  h: 2048
+  c: '#6f7479'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/22727s · ISO 80
+  date: '2026-06-29'
+- f: img-7029
+  w: 1536
+  h: 2048
+  c: '#858079'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/121s · ISO 100
+  date: '2026-06-29'
+- f: img-7064
+  w: 2048
+  h: 1536
+  c: '#262421'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/15s · ISO 1250
+  date: '2026-06-29'
+- f: img-7076
+  w: 2048
+  h: 1536
+  c: '#312b2b'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/25s · ISO 1250
+  date: '2026-06-29'
+- f: 3f1a2245
+  w: 1365
+  h: 2048
+  c: '#7f6b4c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/2.8 · 1/200s · ISO 500
+  date: '2026-06-30'
+- f: 3f1a2251
+  w: 2048
+  h: 1365
+  c: '#6b5a44'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/3.2 · 1/100s · ISO 800
+  date: '2026-06-30'
+- f: 3f1a2274
+  w: 1365
+  h: 2048
+  c: '#7c7262'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 172mm · f/2.8 · 1/200s · ISO 1250
+  date: '2026-06-30'
+- f: 3f1a2288
+  w: 2048
+  h: 1365
+  c: '#737255'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 89mm · f/2.8 · 1/100s · ISO 1000
+  date: '2026-06-30'
+- f: 3f1a2324
+  w: 2048
+  h: 1365
+  c: '#7c7667'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2026-06-30'
+- f: 3f1a2456
+  w: 1365
+  h: 2048
+  c: '#736653'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/3.2 · 1/250s · ISO 800
+  date: '2026-06-30'
+- f: 3f1a2487
+  w: 2048
+  h: 1365
+  c: '#868f6b'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/4 · 1/400s · ISO 100
+  date: '2026-06-30'
+- f: img-7134
+  w: 1536
+  h: 2048
+  c: '#83817b'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/121s · ISO 80
+  date: '2026-06-30'
+- f: img-7178
+  w: 2048
+  h: 1536
+  c: '#9d9787'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/121s · ISO 80
+  date: '2026-06-30'
+- f: img-7183
+  w: 1536
+  h: 2048
+  c: '#8d9281'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/121s · ISO 100
+  date: '2026-06-30'

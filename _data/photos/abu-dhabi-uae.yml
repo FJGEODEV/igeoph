@@ -1,0 +1,65 @@
+# Photos of Abu Dhabi, UAE. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a3644
+  w: 2048
+  h: 1365
+  c: '#909caa'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 168mm · f/5.6 · 1/800s · ISO 100
+  date: '2022-10-29'
+- f: img-1902
+  w: 1536
+  h: 2048
+  c: '#697472'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/5618s · ISO 32
+  date: '2022-10-30'
+- f: img-1906
+  w: 1536
+  h: 2048
+  c: '#868e93'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/3650s · ISO 20
+  date: '2022-10-30'
+- f: img-1930
+  w: 2048
+  h: 1536
+  c: '#a9a69d'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/99s · ISO 32
+  date: '2022-10-30'
+- f: img-1934
+  w: 2048
+  h: 1536
+  c: '#a78c72'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/504s · ISO 20
+  date: '2022-10-30'
+- f: 3f1a3717
+  w: 2048
+  h: 2048
+  c: '#a49f8a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/4.5 · 1/90s · ISO 100
+  date: '2022-11-01'
+- f: 3f1a3760
+  w: 2048
+  h: 2048
+  c: '#926f73'
+  cap: ''
+  cam: Canon EOS R6
+  lens: EF16-35mm f/4L IS USM
+  exp: 34mm · f/4 · 1/60s · ISO 5000
+  date: '2022-11-01'

@@ -1,0 +1,11 @@
+# Photos of Hallstatt, Austria. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1042
+  w: 2048
+  h: 1365
+  c: '#bcbcbb'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/4 · 1/200s · ISO 100
+  date: '2019-05-06'

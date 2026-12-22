@@ -1,0 +1,119 @@
+# Photos of Copenhagen, Denmark. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a4138
+  w: 2048
+  h: 1365
+  c: '#717a82'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2026-08-03'
+- f: 3f1a4149
+  w: 2048
+  h: 1365
+  c: '#928d89'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2026-08-03'
+- f: 3f1a4154
+  w: 2048
+  h: 1365
+  c: '#9a8c7f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 119mm · f/6.3 · 1/640s · ISO 100
+  date: '2026-08-03'
+- f: 3f1a4318
+  w: 1365
+  h: 2048
+  c: '#8c8984'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 84mm · f/5 · 1/320s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4319
+  w: 2048
+  h: 1365
+  c: '#898a88'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4376
+  w: 2048
+  h: 1365
+  c: '#a59c91'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 86mm · f/3.5 · 1/160s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4435
+  w: 2048
+  h: 1365
+  c: '#866e64'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/4 · 1/160s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4445
+  w: 1365
+  h: 2048
+  c: '#a68f73'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 75mm · f/4.5 · 1/200s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4468
+  w: 1365
+  h: 2048
+  c: '#99897f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2026-08-04'
+- f: 3f1a4588
+  w: 2048
+  h: 1365
+  c: '#8b939c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2026-08-05'
+- f: 3f1a4592
+  w: 2048
+  h: 1365
+  c: '#9296a1'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2026-08-05'
+- f: img-0293
+  w: 1536
+  h: 2048
+  c: '#74777c'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/14286s · ISO 80
+  date: '2026-08-05'
+- f: img-0345
+  w: 2048
+  h: 1536
+  c: '#808698'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/6173s · ISO 80
+  date: '2026-08-05'

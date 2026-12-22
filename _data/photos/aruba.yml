@@ -1,0 +1,74 @@
+# Photos of Aruba. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a4389
+  w: 2048
+  h: 1365
+  c: '#c5b288'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/8 · 1/1600s · ISO 100
+  date: '2022-12-19'
+- f: 3f1a4476
+  w: 2048
+  h: 1365
+  c: '#82a3bd'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/5.6 · 1/800s · ISO 100
+  date: '2022-12-20'
+- f: dji-fly-20221220-150440-87-1671583615577-photo
+  w: 2048
+  h: 1166
+  c: '#8da4bb'
+  cap: ''
+  cam: DJI FC7203
+  exp: 4mm · f/2.8 · 1/2500s · ISO 100
+  date: '2022-12-20'
+- f: img-2934
+  w: 2048
+  h: 1536
+  c: '#768b94'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/5376s · ISO 32
+  date: '2022-12-20'
+- f: img-3115
+  w: 2048
+  h: 1536
+  c: '#577992'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 1.54mm f/2.4
+  exp: 2mm · f/2.4 · 1/252s · ISO 25
+  date: '2022-12-22'
+- f: dji-fly-20221223-113610-111-1671827518783-photo
+  w: 2048
+  h: 1152
+  c: '#678eaa'
+  cap: ''
+  cam: "DJI\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0 FC7203\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"
+  exp: 4mm · f/2.8 · 1/2000s · ISO 100
+  date: '2022-12-23'
+- f: dji-fly-20221223-113044-95-1671827578593-photo-optimized
+  w: 2048
+  h: 1152
+  c: '#6fa1c3'
+  cap: ''
+- f: dji-fly-20221223-113054-97-1671827570388-photo-optimized
+  w: 2048
+  h: 1152
+  c: '#8a9fb2'
+  cap: ''
+- f: dji-fly-20221223-113220-103-1671827553227-photo-optimized
+  w: 2048
+  h: 1152
+  c: '#889a9c'
+  cap: ''
+- f: dji-fly-20221223-113224-104-1671827549496-photo-optimized
+  w: 2048
+  h: 1152
+  c: '#9aa1a3'
+  cap: ''

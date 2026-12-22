@@ -1,0 +1,58 @@
+# Photos of Southern California. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1510
+  w: 2048
+  h: 1365
+  c: '#7e98a8'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 142mm · f/7.1 · 1/800s · ISO 100
+  date: '2024-03-11'
+- f: img-1518
+  w: 2048
+  h: 1365
+  c: '#949ba2'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 115mm · f/7.1 · 1/800s · ISO 100
+  date: '2024-03-11'
+- f: img-1558
+  w: 2048
+  h: 1536
+  c: '#888a7e'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/209s · ISO 64
+  date: '2024-03-12'
+- f: 2fd8a6e6558c502041eb565d77b94adb
+  w: 2048
+  h: 1405
+  c: '#9c9894'
+  cap: ''
+  date: '2024-03-14'
+- f: img-1656
+  w: 2048
+  h: 1536
+  c: '#6b6773'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/147s · ISO 40
+  date: '2024-03-14'
+- f: img-1685
+  w: 2048
+  h: 1365
+  c: '#8e8c85'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 36mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-03-14'
+- f: 19baaca52d80f5e7a2359120ff970808
+  w: 1080
+  h: 1920
+  c: '#7a91b1'
+  cap: ''

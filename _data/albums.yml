@@ -1,5 +1,5 @@
 # One entry per album. Edit title / cover / blurb freely.
-# region: europe | north-america | south-america | middle-east | asia | national-parks
+# region: europe | north-america | south-america | middle-east | africa | asia | oceania | national-parks
 - slug: amsterdam-the-netherlands
   title: Amsterdam, The Netherlands
   region: europe
@@ -20,7 +20,8 @@
   path: /gallery/europe/budapest-hungary/
   lat: 47.5
   lon: 19.04
-  cover: ''
+  cover: img-0634
+  year: '2019'
 - slug: cologne-germany
   title: Cologne, Germany
   region: europe
@@ -42,6 +43,7 @@
   lat: 55.95
   lon: -3.19
   cover: img-8230
+  year: '2022'
 - slug: florence-italy
   title: Florence, Italy
   region: europe
@@ -55,7 +57,8 @@
   path: /gallery/europe/hallstatt-austria/
   lat: 47.56
   lon: 13.65
-  cover: ''
+  cover: img-1042
+  year: '2019'
 - slug: london-british
   title: London, England
   region: europe
@@ -63,6 +66,7 @@
   lat: 51.51
   lon: -0.13
   cover: img-0066
+  year: '2022'
 - slug: manchester
   title: Manchester, England
   region: europe
@@ -77,13 +81,15 @@
   lat: 45.46
   lon: 9.19
   cover: img-2617-2
+  year: '2026'
 - slug: munich
   title: Munich, Germany
   region: europe
   path: /gallery/europe/munich/
   lat: 48.14
   lon: 11.58
-  cover: ''
+  cover: 6973276761751997717-img-9627
+  year: '2019'
 - slug: oxford-england
   title: Oxford, England
   region: europe
@@ -104,7 +110,8 @@
   path: /gallery/europe/prague-czech/
   lat: 50.08
   lon: 14.44
-  cover: ''
+  cover: 7106173441834639122-img-0285
+  year: '2019'
 - slug: rome-italy
   title: Rome, Italy
   region: europe
@@ -118,14 +125,16 @@
   path: /gallery/europe/salzburg/
   lat: 47.81
   lon: 13.04
-  cover: ''
+  cover: img-9784
+  year: '2019'
 - slug: vienna-austria
   title: Vienna, Austria
   region: europe
   path: /gallery/europe/vienna-austria/
   lat: 48.21
   lon: 16.37
-  cover: ''
+  cover: img-0101
+  year: '2019'
 - slug: dubai-uae
   title: Dubai, UAE
   region: middle-east
@@ -147,6 +156,7 @@
   lat: 20.8
   lon: -156.33
   cover: img-8542-meitu-17
+  year: '2024'
 - slug: key-west-florida
   title: Key West, Florida
   region: north-america
@@ -259,6 +269,7 @@
   lat: 38.73
   lon: -109.59
   cover: csc-0687
+  year: '2022'
 - slug: canyonlands-national-park-utah
   title: Canyonlands National Park, Utah
   region: national-parks
@@ -266,6 +277,7 @@
   lat: 38.33
   lon: -109.88
   cover: dsc-0786
+  year: '2022'
 - slug: death-valley-national-park-nevada
   title: Death Valley National Park, Nevada
   region: national-parks
@@ -315,3 +327,331 @@
   lat: 37.3
   lon: -113.03
   cover: img-6867
+- slug: aspen-colorado
+  title: Aspen, Colorado
+  region: north-america
+  path: /gallery/north-america/aspen-colorado/
+  lat: 39.19
+  lon: -106.82
+  cover: img-4364
+  year: '2021'
+- slug: toronto-canada
+  title: Toronto & Niagara Falls, Canada
+  region: north-america
+  path: /gallery/north-america/toronto-canada/
+  lat: 43.65
+  lon: -79.38
+  cover: 4990449952168102354-img-0845
+  year: '2019'
+- slug: abu-dhabi-uae
+  title: Abu Dhabi, UAE
+  region: middle-east
+  path: /gallery/middle-east/abu-dhabi-uae/
+  lat: 24.45
+  lon: 54.38
+  cover: 3f1a3644
+  year: '2022'
+- slug: aruba
+  title: Aruba
+  region: south-america
+  path: /gallery/south-america/aruba/
+  lat: 12.52
+  lon: -70.03
+  cover: 3f1a4389
+  year: '2022'
+- slug: banff-national-park-canada
+  title: Banff National Park, Canada
+  region: national-parks
+  path: /national-park-gallery/banff-national-park-canada/
+  lat: 51.18
+  lon: -115.57
+  cover: img-0065
+  year: '2022'
+- slug: belfast-northern-ireland
+  title: Belfast, Northern Ireland
+  region: europe
+  path: /gallery/europe/belfast-northern-ireland/
+  lat: 54.6
+  lon: -5.93
+  cover: img-9345
+  year: '2022'
+- slug: oman
+  title: Oman
+  region: middle-east
+  path: /gallery/middle-east/oman/
+  lat: 23.59
+  lon: 58.41
+  cover: 3f1a3780
+  year: '2022'
+- slug: bahrain
+  title: Bahrain
+  region: middle-east
+  path: /gallery/middle-east/bahrain/
+  lat: 26.23
+  lon: 50.59
+  cover: 3f1a7442
+  year: '2023'
+- slug: brazil
+  title: Rio de Janeiro, Brazil
+  region: south-america
+  path: /gallery/south-america/brazil/
+  lat: -22.91
+  lon: -43.17
+  cover: 3f1a0310
+  year: '2023'
+- slug: egypt
+  title: Cairo & Giza, Egypt
+  region: africa
+  path: /gallery/africa/egypt/
+  lat: 30.04
+  lon: 31.24
+  cover: 3f1a7562
+  year: '2023'
+- slug: hong-kong
+  title: Hong Kong
+  region: asia
+  path: /gallery/asia/hong-kong/
+  lat: 22.3
+  lon: 114.17
+  cover: img-7512
+  year: '2023'
+- slug: los-cabos-mexico
+  title: Los Cabos, Mexico
+  region: south-america
+  path: /gallery/south-america/los-cabos-mexico/
+  lat: 22.89
+  lon: -109.91
+  cover: img-9609
+  year: '2023'
+- slug: osaka-japan
+  title: Osaka, Japan
+  region: asia
+  path: /gallery/asia/osaka-japan/
+  lat: 34.69
+  lon: 135.5
+  cover: 3f1a1515
+  year: '2023'
+- slug: quebec-canada
+  title: Montreal & Quebec, Canada
+  region: north-america
+  path: /gallery/north-america/quebec-canada/
+  lat: 46.81
+  lon: -71.21
+  cover: 3f1a8560
+  year: '2023'
+- slug: lencois-maranhenses-brazil
+  title: Lençóis Maranhenses, Brazil
+  region: national-parks
+  path: /national-park-gallery/lencois-maranhenses-brazil/
+  lat: -2.53
+  lon: -43.12
+  cover: 3f1a0792
+  year: '2023'
+- slug: tokyo-japan
+  title: Tokyo, Japan
+  region: asia
+  path: /gallery/asia/tokyo-japan/
+  lat: 35.68
+  lon: 139.69
+  cover: img-7719
+  year: '2023'
+- slug: xian-china
+  title: Xi'an, China
+  region: asia
+  path: /gallery/asia/xian-china/
+  lat: 34.34
+  lon: 108.94
+  cover: img-8303
+  year: '2023'
+- slug: southern-california
+  title: Southern California
+  region: north-america
+  path: /gallery/north-america/southern-california/
+  lat: 33.7
+  lon: -117.0
+  cover: img-1510
+  year: '2024'
+- slug: bavaria-germany
+  title: Bavaria, Germany
+  region: europe
+  path: /gallery/europe/bavaria-germany/
+  lat: 48.7
+  lon: 10.3
+  cover: img-2626
+  year: '2024'
+- slug: guatemala
+  title: Antigua, Guatemala
+  region: south-america
+  path: /gallery/south-america/guatemala/
+  lat: 14.56
+  lon: -90.73
+  cover: img-3984
+  year: '2024'
+- slug: morocco
+  title: Marrakech & Fes, Morocco
+  region: africa
+  path: /gallery/africa/morocco/
+  lat: 31.63
+  lon: -7.99
+  cover: img-3345
+  year: '2024'
+- slug: petra-jordan
+  title: Petra, Jordan
+  region: middle-east
+  path: /gallery/middle-east/petra-jordan/
+  lat: 30.33
+  lon: 35.44
+  cover: img-1097
+  year: '2024'
+- slug: sahara-desert-morocco
+  title: Sahara Desert, Morocco
+  region: africa
+  path: /gallery/africa/sahara-desert-morocco/
+  lat: 31.1
+  lon: -4.01
+  cover: img-3568
+  year: '2024'
+- slug: tunisia
+  title: Tunisia
+  region: africa
+  path: /gallery/africa/tunisia/
+  lat: 35.3
+  lon: 10.71
+  cover: img-3806
+  year: '2024'
+- slug: wadi-rum-jordan
+  title: Wadi Rum, Jordan
+  region: middle-east
+  path: /gallery/middle-east/wadi-rum-jordan/
+  lat: 29.58
+  lon: 35.42
+  cover: img-1187
+  year: '2024'
+- slug: angkor-cambodia
+  title: Angkor, Cambodia
+  region: asia
+  path: /gallery/asia/angkor-cambodia/
+  lat: 13.41
+  lon: 103.87
+  cover: img-8682
+  year: '2025'
+- slug: dominican-republic
+  title: Punta Cana, Dominican Republic
+  region: south-america
+  path: /gallery/south-america/dominican-republic/
+  lat: 18.58
+  lon: -68.4
+  cover: img-3096
+  year: '2025'
+- slug: hanoi-vietnam
+  title: Hanoi & Ha Long Bay, Vietnam
+  region: asia
+  path: /gallery/asia/hanoi-vietnam/
+  lat: 21.03
+  lon: 105.85
+  cover: img-9177
+  year: '2025'
+- slug: lisbon-portugal
+  title: Lisbon & Sintra, Portugal
+  region: europe
+  path: /gallery/europe/lisbon-portugal/
+  lat: 38.72
+  lon: -9.14
+  cover: 3f1a8254
+  year: '2025'
+- slug: spain
+  title: Madrid & Barcelona, Spain
+  region: europe
+  path: /gallery/europe/spain/
+  lat: 40.42
+  lon: -3.7
+  cover: img-1596
+  year: '2025'
+- slug: mount-bromo-indonesia
+  title: Mount Bromo, Indonesia
+  region: asia
+  path: /gallery/asia/mount-bromo-indonesia/
+  lat: -7.94
+  lon: 112.95
+  cover: 3f1a3302
+  year: '2026'
+- slug: cairns-great-barrier-reef
+  title: Cairns & the Great Barrier Reef, Australia
+  region: oceania
+  path: /gallery/oceania/cairns-great-barrier-reef/
+  lat: -16.92
+  lon: 145.77
+  cover: 3f1a2602
+  year: '2026'
+- slug: torres-del-paine-chile
+  title: Torres del Paine, Chile
+  region: national-parks
+  path: /national-park-gallery/torres-del-paine-chile/
+  lat: -51.0
+  lon: -73.0
+  cover: img-3191
+  year: '2026'
+- slug: sydney-australia
+  title: Sydney, Australia
+  region: oceania
+  path: /gallery/oceania/sydney-australia/
+  lat: -33.87
+  lon: 151.21
+  cover: 3f1a2115
+  year: '2026'
+- slug: copenhagen-denmark
+  title: Copenhagen, Denmark
+  region: europe
+  path: /gallery/europe/copenhagen-denmark/
+  lat: 55.68
+  lon: 12.57
+  cover: 3f1a4138
+  year: '2026'
+- slug: easter-island-chile
+  title: Easter Island, Chile
+  region: south-america
+  path: /gallery/south-america/easter-island-chile/
+  lat: -27.12
+  lon: -109.35
+  cover: img-2606
+  year: '2026'
+- slug: guiyang-china
+  title: Guiyang, China
+  region: asia
+  path: /gallery/asia/guiyang-china/
+  lat: 26.65
+  lon: 106.63
+  cover: img-4648
+  year: '2026'
+- slug: helsinki-finland
+  title: Helsinki, Finland
+  region: europe
+  path: /gallery/europe/helsinki-finland/
+  lat: 60.17
+  lon: 24.94
+  cover: 3f1a3668
+  year: '2026'
+- slug: borobudur-indonesia
+  title: Borobudur, Indonesia
+  region: asia
+  path: /gallery/asia/borobudur-indonesia/
+  lat: -7.61
+  lon: 110.2
+  cover: 3f1a3510
+  year: '2026'
+- slug: tallinn-estonia
+  title: Tallinn, Estonia
+  region: europe
+  path: /gallery/europe/tallinn-estonia/
+  lat: 59.44
+  lon: 24.75
+  cover: img-9578
+  year: '2026'
+- slug: venice-italy
+  title: Venice, Italy
+  region: europe
+  path: /gallery/europe/venice-italy/
+  lat: 45.44
+  lon: 12.32
+  cover: 3f1a4913
+  year: '2026'

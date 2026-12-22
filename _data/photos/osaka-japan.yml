@@ -1,0 +1,83 @@
+# Photos of Osaka, Japan. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a1362
+  w: 1365
+  h: 2048
+  c: '#847473'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 77mm · f/5.6 · 1/250s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1420
+  w: 1500
+  h: 2048
+  c: '#94978f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 108mm · f/6.3 · 1/640s · ISO 200
+  date: '2023-07-06'
+- f: 3f1a1490
+  w: 1365
+  h: 2048
+  c: '#7e7773'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/4.5 · 1/200s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1508
+  w: 1365
+  h: 2048
+  c: '#838280'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/250s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1515
+  w: 2048
+  h: 1346
+  c: '#959276'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 172mm · f/4.5 · 1/500s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1527
+  w: 2048
+  h: 1463
+  c: '#6f7151'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 104mm · f/5 · 1/400s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1547
+  w: 1365
+  h: 2048
+  c: '#8b8375'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 142mm · f/4 · 1/250s · ISO 100
+  date: '2023-07-06'
+- f: 3f1a1585
+  w: 2048
+  h: 1365
+  c: '#8f7876'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2023-07-06'
+- f: img-7978
+  w: 1536
+  h: 2048
+  c: '#786c52'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/60s · ISO 400
+  date: '2023-07-07'

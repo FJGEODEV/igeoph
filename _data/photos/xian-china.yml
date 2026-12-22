@@ -1,0 +1,35 @@
+# Photos of Xi'an, China. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8150
+  w: 1536
+  h: 2048
+  c: '#8a8d88'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 7.5mm f/2.2
+  exp: 8mm · f/2.2 · 1/156s · ISO 20
+  date: '2023-07-13'
+- f: img-8303
+  w: 2048
+  h: 1536
+  c: '#777774'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 1.54mm f/2.4
+  exp: 2mm · f/2.4 · 1/67s · ISO 320
+  date: '2023-07-14'
+- f: img-8390
+  w: 1536
+  h: 2048
+  c: '#926c53'
+  cap: ''
+- f: img-8391
+  w: 1536
+  h: 2048
+  c: '#987a66'
+  cap: ''
+- f: img-8392
+  w: 1536
+  h: 2048
+  c: '#927f72'
+  cap: ''

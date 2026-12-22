@@ -1,0 +1,65 @@
+# Photos of Oman. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a3780
+  w: 2048
+  h: 1365
+  c: '#868996'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 135mm · f/6.3 · 1/800s · ISO 100
+  date: '2022-11-03'
+- f: 3f1a3799
+  w: 2048
+  h: 1365
+  c: '#717273'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 125
+  date: '2022-11-03'
+- f: 3f1a3812
+  w: 1365
+  h: 2048
+  c: '#aaabac'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 75mm · f/5.6 · 1/250s · ISO 125
+  date: '2022-11-03'
+- f: 3f1a3852
+  w: 2048
+  h: 1365
+  c: '#646e6e'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2022-11-03'
+- f: 3f1a3870
+  w: 2048
+  h: 1365
+  c: '#999588'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2022-11-03'
+- f: 3f1a3966
+  w: 2048
+  h: 1365
+  c: '#8a8279'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2022-11-04'
+- f: 3f1a3993
+  w: 2048
+  h: 1365
+  c: '#989da9'
+  cap: ''
+  cam: Canon EOS R6
+  lens: EF16-35mm f/4L IS USM
+  exp: 24mm · f/10 · 1/400s · ISO 100
+  date: '2022-11-04'

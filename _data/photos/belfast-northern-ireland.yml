@@ -1,0 +1,74 @@
+# Photos of Belfast, Northern Ireland. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-9345
+  w: 2048
+  h: 1365
+  c: '#979696'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 16mm · f/4 · 1/320s · ISO 125
+  date: '2022-06-06'
+- f: img-9539
+  w: 2048
+  h: 1365
+  c: '#a2ae8e'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 81mm · f/4 · 1/640s · ISO 250
+  date: '2022-06-07'
+- f: img-9540
+  w: 1365
+  h: 2048
+  c: '#a8a5a5'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/4 · 1/500s · ISO 250
+  date: '2022-06-07'
+- f: img-9541
+  w: 2048
+  h: 1365
+  c: '#b0bccd'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 200mm · f/4 · 1/1000s · ISO 2000
+  date: '2022-06-07'
+- f: img-9543
+  w: 2048
+  h: 1365
+  c: '#8b8884'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 28mm · f/4 · 1/320s · ISO 160
+  date: '2022-06-07'
+- f: img-9544
+  w: 2048
+  h: 1365
+  c: '#afa4a6'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/4 · 1/500s · ISO 250
+  date: '2022-06-07'
+- f: img-9545
+  w: 2048
+  h: 1365
+  c: '#acad8e'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 144mm · f/4 · 1/1000s · ISO 1250
+  date: '2022-06-07'
+- f: img-9546
+  w: 1365
+  h: 2048
+  c: '#778d6d'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 200mm · f/4 · 1/1250s · ISO 2000
+  date: '2022-06-07'

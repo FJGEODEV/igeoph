@@ -1,0 +1,92 @@
+# Photos of Wadi Rum, Jordan. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1187
+  w: 2048
+  h: 1365
+  c: '#a17166'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 34mm · f/2.8 · 1/60s · ISO 320
+  date: '2024-02-16'
+- f: img-1191
+  w: 2048
+  h: 1365
+  c: '#955b4c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/2.8 · 1/500s · ISO 25600
+  date: '2024-02-16'
+- f: img-1192
+  w: 2048
+  h: 1365
+  c: '#9d6f61'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 39mm · f/3.2 · 1/500s · ISO 25600
+  date: '2024-02-16'
+- f: img-1193
+  w: 2048
+  h: 1365
+  c: '#84523f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 34mm · f/2.8 · 1/60s · ISO 5000
+  date: '2024-02-16'
+- f: img-1195
+  w: 2048
+  h: 1365
+  c: '#a47566'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 24mm · f/2.8 · 1/200s · ISO 25600
+  date: '2024-02-16'
+- f: img-1200
+  w: 2048
+  h: 1365
+  c: '#6f524a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 24mm · f/2.8 · 1/30s · ISO 25600
+  date: '2024-02-16'
+- f: img-1202
+  w: 2048
+  h: 1365
+  c: '#88613d'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 128mm · f/6.3 · 1/640s · ISO 100
+  date: '2024-02-16'
+- f: img-1133
+  w: 2048
+  h: 1536
+  c: '#866d75'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/989s · ISO 80
+  date: '2024-02-17'
+- f: img-1232
+  w: 2048
+  h: 1536
+  c: '#af9189'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/7576s · ISO 80
+  date: '2024-02-18'
+- f: img-1233
+  w: 2048
+  h: 1536
+  c: '#bc8d6c'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/4545s · ISO 80
+  date: '2024-02-18'

@@ -1,0 +1,101 @@
+# Photos of Helsinki, Finland. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a3668
+  w: 2048
+  h: 1365
+  c: '#878787'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 128mm · f/6.3 · 1/640s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3693
+  w: 2048
+  h: 1365
+  c: '#775037'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3727
+  w: 1365
+  h: 2048
+  c: '#9f8f84'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/320s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3730
+  w: 2048
+  h: 1365
+  c: '#96928c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 92mm · f/6.3 · 1/500s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3736
+  w: 1365
+  h: 2048
+  c: '#8a8782'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 182mm · f/5.6 · 1/640s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3780
+  w: 1365
+  h: 2048
+  c: '#9a9894'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a3814
+  w: 1365
+  h: 2048
+  c: '#727d8f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/8 · 1/640s · ISO 100
+  date: '2026-07-30'
+- f: 3f1a4114
+  w: 1365
+  h: 2048
+  c: '#969899'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2026-08-02'
+- f: img-0005
+  w: 1536
+  h: 2048
+  c: '#626b81'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/3279s · ISO 80
+  date: '2026-08-02'
+- f: img-0013
+  w: 2048
+  h: 1536
+  c: '#7f7e8e'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/770s · ISO 25
+  date: '2026-08-02'
+- f: img-9962
+  w: 2048
+  h: 1536
+  c: '#695f5b'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/188s · ISO 100
+  date: '2026-08-02'

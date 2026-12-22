@@ -1,5 +1,176 @@
 # Photos of Hawaii. Edit 'cap' to change captions; set 'feat: true'
 # to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-5065
+  w: 2048
+  h: 1365
+  c: '#9e9f9d'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 54mm · f/4 · 1/125s · ISO 100
+  date: '2024-11-21'
+- f: img-5071
+  w: 2048
+  h: 1365
+  c: '#6890aa'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 86mm · f/6.3 · 1/500s · ISO 100
+  date: '2024-11-21'
+- f: img-5073
+  w: 2048
+  h: 1365
+  c: '#8399b3'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/5.6 · 1/800s · ISO 100
+  date: '2024-11-21'
+- f: img-5201
+  w: 2048
+  h: 1365
+  c: '#9b9c9f'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/4 · 1/400s · ISO 100
+  date: '2024-11-23'
+- f: img-5208
+  w: 2048
+  h: 1365
+  c: '#8c8a87'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/4.5 · 1/200s · ISO 100
+  date: '2024-11-23'
+- f: img-5212
+  w: 1365
+  h: 2048
+  c: '#58290e'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 92mm · f/2.8 · 1/60s · ISO 25600
+  date: '2024-11-23'
+- f: img-5216
+  w: 2048
+  h: 1365
+  c: '#797879'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2024-11-23'
+- f: img-5219
+  w: 1365
+  h: 2048
+  c: '#848566'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/5 · 1/640s · ISO 100
+  date: '2024-11-23'
+- f: img-5223
+  w: 2048
+  h: 1365
+  c: '#969495'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5 · 1/250s · ISO 100
+  date: '2024-11-23'
+- f: img-5286
+  w: 2048
+  h: 1536
+  c: '#777d6b'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/880s · ISO 64
+  date: '2024-11-25'
+- f: img-5392
+  w: 2048
+  h: 1365
+  c: '#848d96'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/4.5 · 1/500s · ISO 100
+  date: '2024-11-26'
+- f: img-5399
+  w: 1365
+  h: 2048
+  c: '#8a8582'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 89mm · f/5.6 · 1/400s · ISO 100
+  date: '2024-11-26'
+- f: img-5403
+  w: 1365
+  h: 2048
+  c: '#8c8581'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2024-11-26'
+- f: img-5411
+  w: 1365
+  h: 2048
+  c: '#86838a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 100mm · f/5.6 · 1/400s · ISO 100
+  date: '2024-11-26'
+- f: img-5419
+  w: 1365
+  h: 2048
+  c: '#748ead'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2024-11-27'
+- f: img-5420
+  w: 2048
+  h: 1365
+  c: '#687f96'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/5 · 1/640s · ISO 100
+  date: '2024-11-27'
+- f: img-5423
+  w: 2048
+  h: 1365
+  c: '#7e96b2'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 163mm · f/5.6 · 1/800s · ISO 100
+  date: '2024-11-27'
+- f: img-5425
+  w: 2048
+  h: 1365
+  c: '#718dab'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 168mm · f/5.6 · 1/800s · ISO 100
+  date: '2024-11-27'
+- f: img-5427
+  w: 2048
+  h: 1365
+  c: '#7e8681'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 92mm · f/7.1 · 1/640s · ISO 100
+  date: '2024-11-27'
 - f: img-8542-meitu-17
   w: 1024
   h: 683

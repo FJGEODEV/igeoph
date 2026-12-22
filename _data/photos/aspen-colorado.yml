@@ -1,0 +1,83 @@
+# Photos of Aspen, Colorado. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-4364
+  w: 2048
+  h: 1365
+  c: '#9c8659'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/8 · 1/125s · ISO 100
+  date: '2021-09-30'
+- f: img-5491
+  w: 2048
+  h: 1536
+  c: '#838173'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/8547s · ISO 32
+  date: '2021-10-01'
+- f: img-5492
+  w: 1365
+  h: 2048
+  c: '#a78640'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/5.6 · 1/80s · ISO 100
+  date: '2021-10-01'
+- f: img-5494
+  w: 1365
+  h: 2048
+  c: '#847a5b'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 35mm · f/7.1 · 1/50s · ISO 100
+  date: '2021-10-01'
+- f: img-5495
+  w: 2048
+  h: 1365
+  c: '#94744e'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF16-35mm f/4L IS USM
+  exp: 23mm · f/8 · 1/60s · ISO 100
+  date: '2021-10-01'
+- f: img-5496
+  w: 1365
+  h: 2048
+  c: '#9c9488'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 93mm · f/9 · 1/200s · ISO 100
+  date: '2021-10-01'
+- f: img-5497
+  w: 2048
+  h: 1365
+  c: '#8b754a'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/4 · 1/500s · ISO 160
+  date: '2021-10-01'
+- f: img-5498
+  w: 1365
+  h: 2048
+  c: '#93826d'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/9 · 1/200s · ISO 100
+  date: '2021-10-01'
+- f: img-5499
+  w: 1365
+  h: 2048
+  c: '#9c8c7a'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/9 · 1/160s · ISO 100
+  date: '2021-10-01'

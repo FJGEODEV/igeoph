@@ -1,0 +1,83 @@
+# Photos of Petra, Jordan. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-1097
+  w: 2048
+  h: 1365
+  c: '#ab8969'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 33mm · f/6.3 · 1/320s · ISO 100
+  date: '2024-02-16'
+- f: img-1118
+  w: 2048
+  h: 1365
+  c: '#a68d79'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 25mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-02-16'
+- f: img-1159
+  w: 1365
+  h: 2048
+  c: '#a47c65'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 24mm · f/3.5 · 1/100s · ISO 100
+  date: '2024-02-16'
+- f: img-1161
+  w: 2048
+  h: 1365
+  c: '#9f7360'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 35mm · f/5 · 1/200s · ISO 100
+  date: '2024-02-16'
+- f: img-1162
+  w: 2048
+  h: 1365
+  c: '#a4765b'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 24mm · f/5 · 1/200s · ISO 100
+  date: '2024-02-16'
+- f: img-1163
+  w: 2048
+  h: 1365
+  c: '#af8269'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 50mm · f/5 · 1/200s · ISO 100
+  date: '2024-02-16'
+- f: img-1168
+  w: 2048
+  h: 1365
+  c: '#a98871'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2024-02-16'
+- f: img-1174
+  w: 2048
+  h: 1365
+  c: '#8c756c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF15-35mm F2.8 L IS USM
+  exp: 22mm · f/5 · 1/200s · ISO 100
+  date: '2024-02-16'
+- f: img-1181
+  w: 2048
+  h: 1365
+  c: '#a47b66'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF15-35mm F2.8 L IS USM
+  exp: 21mm · f/4 · 1/100s · ISO 100
+  date: '2024-02-16'

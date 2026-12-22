@@ -1,0 +1,173 @@
+# Photos of Bavaria, Germany. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2619
+  w: 1365
+  h: 2048
+  c: '#78796c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 43mm · f/5 · 1/200s · ISO 100
+  date: '2024-06-04'
+- f: img-2626
+  w: 2048
+  h: 1365
+  c: '#918b83'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 52mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-06-04'
+- f: img-2628
+  w: 2048
+  h: 1365
+  c: '#82827a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2024-06-04'
+- f: img-2633
+  w: 2048
+  h: 1365
+  c: '#818182'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 56mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-06-04'
+- f: img-2659
+  w: 2048
+  h: 1536
+  c: '#7c9280'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back dual camera 9mm f/2.8
+  exp: 9mm · f/2.8 · 1/431s · ISO 32
+  date: '2024-06-06'
+- f: img-2663
+  w: 2048
+  h: 1536
+  c: '#8ea08e'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/4762s · ISO 80
+  date: '2024-06-06'
+- f: img-2724
+  w: 2048
+  h: 1365
+  c: '#81847b'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 48mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-06-06'
+- f: img-2729
+  w: 2048
+  h: 1365
+  c: '#8d9d89'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/5 · 1/640s · ISO 100
+  date: '2024-06-06'
+- f: img-2730
+  w: 2048
+  h: 1365
+  c: '#767d79'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 187mm · f/5.6 · 1/800s · ISO 100
+  date: '2024-06-06'
+- f: img-2851
+  w: 1536
+  h: 2048
+  c: '#8c939b'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/642s · ISO 64
+  date: '2024-06-07'
+- f: img-2860
+  w: 2048
+  h: 1536
+  c: '#7f7c79'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/186s · ISO 40
+  date: '2024-06-07'
+- f: img-2861
+  w: 2048
+  h: 1536
+  c: '#8c8c8a'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/1949s · ISO 80
+  date: '2024-06-07'
+- f: img-2872
+  w: 1365
+  h: 2048
+  c: '#989592'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/2.8 · 1/250s · ISO 100
+  date: '2024-06-07'
+- f: img-2875
+  w: 1365
+  h: 2048
+  c: '#89888a'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 59mm · f/5.6 · 1/250s · ISO 100
+  date: '2024-06-07'
+- f: img-2877
+  w: 1365
+  h: 2048
+  c: '#7b746e'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 40mm · f/6.3 · 1/320s · ISO 100
+  date: '2024-06-07'
+- f: img-2882
+  w: 2048
+  h: 1365
+  c: '#7a726c'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 54mm · f/7.1 · 1/400s · ISO 100
+  date: '2024-06-07'
+- f: img-2945
+  w: 2048
+  h: 1365
+  c: '#8f8c7d'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/5.6 · 1/320s · ISO 100
+  date: '2024-06-08'
+- f: img-2946
+  w: 2048
+  h: 1365
+  c: '#6f7954'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/500s · ISO 100
+  date: '2024-06-08'
+- f: img-2949
+  w: 2048
+  h: 1365
+  c: '#958e83'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF24-70mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2024-06-08'

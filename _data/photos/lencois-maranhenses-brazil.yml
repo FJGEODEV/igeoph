@@ -1,0 +1,83 @@
+# Photos of Lençóis Maranhenses, Brazil. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a0792
+  w: 2048
+  h: 1365
+  c: '#b8b39e'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 200mm · f/4.5 · 1/500s · ISO 100
+  date: '2023-06-08'
+- f: 3f1a0812
+  w: 2048
+  h: 1365
+  c: '#b3ae9d'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 135mm · f/5 · 1/500s · ISO 100
+  date: '2023-06-08'
+- f: 3f1a0835
+  w: 2048
+  h: 1211
+  c: '#aba99b'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 172mm · f/4 · 1/400s · ISO 100
+  date: '2023-06-08'
+- f: 3f1a0929
+  w: 2048
+  h: 1365
+  c: '#a8aba9'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 142mm · f/7.1 · 1/1000s · ISO 100
+  date: '2023-06-09'
+- f: 3f1a0995
+  w: 2048
+  h: 1365
+  c: '#a3aca9'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 177mm · f/6.3 · 1/1000s · ISO 100
+  date: '2023-06-09'
+- f: 3f1a1034
+  w: 2048
+  h: 1365
+  c: '#89a6b3'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 135mm · f/6.3 · 1/800s · ISO 100
+  date: '2023-06-09'
+- f: img-6848
+  w: 1536
+  h: 2048
+  c: '#8fa7b6'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 1.54mm f/2.4
+  exp: 2mm · f/2.4 · 1/2660s · ISO 25
+  date: '2023-06-09'
+- f: img-6873
+  w: 2048
+  h: 1536
+  c: '#8ead95'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 1.54mm f/2.4
+  exp: 2mm · f/2.4 · 1/2994s · ISO 25
+  date: '2023-06-09'
+- f: img-6972
+  w: 2048
+  h: 1209
+  c: '#aebdc0'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/7937s · ISO 32
+  date: '2023-06-09'

@@ -1,6 +1,6 @@
 title: "Fan's Photography World"
 tagline: "Places, light and the shape of the Earth"
-description: "Travel and landscape photography by Fan Jiang — cities of Europe and the Americas and the national parks of the American West."
+description: "Travel and landscape photography by Fan Jiang — cities and landscapes across Europe, the Americas, the Middle East, Africa, Asia and Oceania."
 author: Fan Jiang
 url: "https://igeoph.com"
 baseurl: ""
@@ -22,6 +22,8 @@ regions:
   - {key: south-america,  label: Latin America,   path: /gallery/south-america/}
   - {key: middle-east,    label: Middle East,     path: /gallery/middle-east/}
   - {key: asia,           label: Asia,            path: /gallery/asia/}
+  - {key: africa,         label: Africa,          path: /gallery/africa/}
+  - {key: oceania,        label: Oceania,         path: /gallery/oceania/}
   - {key: national-parks, label: National Parks,  path: /national-park-gallery/}
 links:
   research: https://jiangfan.us

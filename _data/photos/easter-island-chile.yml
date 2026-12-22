@@ -1,0 +1,119 @@
+# Photos of Easter Island, Chile. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-2606
+  w: 2048
+  h: 1536
+  c: '#6d625c'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/100s · ISO 200
+  date: '2026-11-26'
+- f: img-2623
+  w: 1536
+  h: 2048
+  c: '#7a6c6c'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/7353s · ISO 80
+  date: '2026-11-26'
+- f: img-2695
+  w: 2048
+  h: 1536
+  c: '#8e9598'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/9091s · ISO 80
+  date: '2026-11-27'
+- f: img-2796
+  w: 2048
+  h: 1158
+  c: '#93a1a0'
+  cap: ''
+  date: '2026-11-28'
+- f: img-2797
+  w: 2048
+  h: 1160
+  c: '#839395'
+  cap: ''
+  date: '2026-11-28'
+- f: img-2849
+  w: 2048
+  h: 1536
+  c: '#909670'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/3953s · ISO 80
+  date: '2026-11-28'
+- f: img-2869
+  w: 1536
+  h: 2048
+  c: '#87887e'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/8130s · ISO 80
+  date: '2026-11-28'
+- f: img-2872
+  w: 2048
+  h: 1536
+  c: '#969687'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/6024s · ISO 64
+  date: '2026-11-28'
+- f: img-2879
+  w: 1536
+  h: 2048
+  c: '#908f73'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/5319s · ISO 80
+  date: '2026-11-28'
+- f: temp-uhdr-1795818317160
+  w: 2048
+  h: 1538
+  c: '#85908c'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/2 · 1/2198s · ISO 278
+- f: temp-uhdr-1795818340907
+  w: 2048
+  h: 1538
+  c: '#718292'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/1.8 · 1/5236s · ISO 105
+- f: temp-uhdr-1795889544375
+  w: 2048
+  h: 1152
+  c: '#797f73'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/2 · 1/526s · ISO 273
+- f: temp-uhdr-1795897745366
+  w: 2048
+  h: 1152
+  c: '#697c93'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/2 · 1/1429s · ISO 275
+- f: temp-uhdr-1795897950153
+  w: 2048
+  h: 1152
+  c: '#7e8787'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/1.8 · 1/2558s · ISO 101
+- f: temp-uhdr-1795898604654
+  w: 2048
+  h: 1152
+  c: '#898a8b'
+  cap: ''
+  cam: Insta360 Luna Ultra
+  exp: f/2 · 1/1261s · ISO 277

@@ -1,0 +1,65 @@
+# Photos of Bahrain. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: 3f1a7429
+  w: 1365
+  h: 2048
+  c: '#87775e'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/6.3 · 1/400s · ISO 100
+  date: '2023-02-18'
+- f: 3f1a7442
+  w: 2048
+  h: 1365
+  c: '#c4c2b7'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 128mm · f/6.3 · 1/640s · ISO 100
+  date: '2023-02-18'
+- f: 3f1a7447
+  w: 2048
+  h: 1365
+  c: '#aaab9b'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 86mm · f/7.1 · 1/640s · ISO 100
+  date: '2023-02-18'
+- f: 3f1a7463
+  w: 2048
+  h: 1365
+  c: '#b4b4a7'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF70-200mm F2.8 L IS USM
+  exp: 70mm · f/7.1 · 1/640s · ISO 100
+  date: '2023-02-18'
+- f: 3f1a7492
+  w: 2048
+  h: 1365
+  c: '#4b6786'
+  cap: ''
+  cam: Canon EOS R6
+  lens: RF15-35mm F2.8 L IS USM
+  exp: 24mm · f/9 · 1/640s · ISO 100
+  date: '2023-02-18'
+- f: img-4061
+  w: 1536
+  h: 2048
+  c: '#7b8c99'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back dual wide camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/5618s · ISO 50
+  date: '2023-02-18'
+- f: img-4113
+  w: 1529
+  h: 2048
+  c: '#a29f90'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/100s · ISO 80
+  date: '2023-02-19'

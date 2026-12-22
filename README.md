@@ -42,7 +42,7 @@ python tools/add_photos.py ~/Pictures/Kyoto kyoto-japan --new \
     --title "Kyoto, Japan" --region asia --lat 35.01 --lon 135.77
 ```
 
-The available regions are `europe`, `north-america`, `south-america`, `middle-east`, `asia` and `national-parks`. The new album appears on the map, on the home page and on its region page automatically.
+The available regions are `europe`, `north-america`, `south-america`, `middle-east`, `africa`, `asia`, `oceania` and `national-parks`. The new album appears on the map, on the home page and on its region page automatically.
 
 ## Journal post
 

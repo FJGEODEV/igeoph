@@ -1,5 +1,38 @@
 # Photos of Edinburgh, Scotland. Edit 'cap' to change captions; set 'feat: true'
 # to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-6483
+  w: 1345
+  h: 2048
+  c: '#848081'
+  cap: ''
+  date: '2022-06-03'
+- f: img-8950
+  w: 2048
+  h: 1365
+  c: '#a3a9a6'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 89mm · f/4 · 1/640s · ISO 160
+  date: '2022-06-03'
+- f: img-9373
+  w: 2048
+  h: 1365
+  c: '#8b8b8b'
+  cap: ''
+  cam: Canon EOS 6D
+  lens: EF70-200mm f/4L IS USM
+  exp: 70mm · f/4 · 1/500s · ISO 160
+  date: '2022-06-04'
+- f: img-9374
+  w: 1536
+  h: 2048
+  c: '#777f84'
+  cap: ''
+  cam: Apple iPhone 12 Pro Max
+  lens: iPhone 12 Pro Max back triple camera 5.1mm f/1.6
+  exp: 5mm · f/1.6 · 1/3003s · ISO 32
+  date: '2022-06-04'
 - f: img-8230
   w: 1024
   h: 683
@@ -55,3 +88,13 @@
   h: 683
   c: '#6a7076'
   cap: The night is coming
+- f: img-8730
+  w: 2048
+  h: 1196
+  c: '#717d81'
+  cap: ''
+- f: img-9372
+  w: 1365
+  h: 2048
+  c: '#9d9793'
+  cap: ''
