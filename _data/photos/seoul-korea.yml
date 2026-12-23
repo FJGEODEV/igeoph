@@ -1,0 +1,65 @@
+# Photos of Seoul, South Korea. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-7773
+  w: 1536
+  h: 2048
+  c: '#686d65'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/1779s · ISO 80
+  date: '2025-06-17'
+- f: img-7781
+  w: 1536
+  h: 2048
+  c: '#7c8585'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/4545s · ISO 80
+  date: '2025-06-17'
+- f: img-7784
+  w: 2048
+  h: 1536
+  c: '#8c9190'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/7576s · ISO 80
+  date: '2025-06-17'
+- f: img-7794
+  w: 2048
+  h: 1536
+  c: '#868b8e'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/477s · ISO 40
+  date: '2025-06-17'
+- f: img-7797
+  w: 2048
+  h: 1536
+  c: '#979e9e'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/6211s · ISO 64
+  date: '2025-06-17'
+- f: img-7798
+  w: 1536
+  h: 2048
+  c: '#758990'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 6.86mm f/1.78
+  exp: 7mm · f/1.78 · 1/4367s · ISO 64
+  date: '2025-06-17'
+- f: img-7804
+  w: 2048
+  h: 1536
+  c: '#817975'
+  cap: ''
+  cam: Apple iPhone 14 Pro Max
+  lens: iPhone 14 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/120s · ISO 40
+  date: '2025-06-17'

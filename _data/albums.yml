@@ -655,3 +655,35 @@
   lon: 12.32
   cover: 3f1a4913
   year: '2026'
+- slug: western-caribbean-cruise
+  title: Western Caribbean Cruise
+  region: south-america
+  path: /gallery/south-america/western-caribbean-cruise/
+  lat: 16.32
+  lon: -86.54
+  cover: img-6056
+  year: '2025'
+- slug: seoul-korea
+  title: Seoul, South Korea
+  region: asia
+  path: /gallery/asia/seoul-korea/
+  lat: 37.57
+  lon: 126.98
+  cover: img-7784
+  year: '2025'
+- slug: singapore
+  title: Singapore
+  region: asia
+  path: /gallery/asia/singapore/
+  lat: 1.29
+  lon: 103.85
+  cover: img-8195
+  year: '2026'
+- slug: yunnan-china
+  title: Lijiang & Dali, Yunnan, China
+  region: asia
+  path: /gallery/asia/yunnan-china/
+  lat: 26.87
+  lon: 100.23
+  cover: img-8280
+  year: '2025'

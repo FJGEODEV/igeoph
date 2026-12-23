@@ -1,0 +1,83 @@
+# Photos of Singapore. Edit 'cap' to change captions; set 'feat: true'
+# to show a photo in the home-page slideshow; delete an entry to hide it.
+- f: img-8195
+  w: 2048
+  h: 1536
+  c: '#6a745d'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/528s · ISO 80
+  date: '2026-07-09'
+- f: img-8197
+  w: 2048
+  h: 1536
+  c: '#4f4b43'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/25s · ISO 800
+  date: '2026-07-09'
+- f: img-8200
+  w: 2048
+  h: 1536
+  c: '#463f3c'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/50s · ISO 1250
+  date: '2026-07-09'
+- f: img-8202
+  w: 2048
+  h: 1536
+  c: '#6c5e5b'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/50s · ISO 250
+  date: '2026-07-09'
+- f: img-8208
+  w: 2048
+  h: 1536
+  c: '#797976'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/100s · ISO 125
+  date: '2026-07-09'
+- f: img-8209
+  w: 2048
+  h: 1536
+  c: '#5f5448'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/345s · ISO 80
+  date: '2026-07-09'
+- f: img-8210
+  w: 2048
+  h: 1536
+  c: '#443d31'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 2mm · f/2.2 · 1/100s · ISO 50
+  date: '2026-07-09'
+- f: img-8211
+  w: 1536
+  h: 2048
+  c: '#7d6e59'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 6.765mm f/1.78
+  exp: 7mm · f/1.78 · 1/100s · ISO 160
+  date: '2026-07-09'
+- f: img-8207
+  w: 1536
+  h: 2048
+  c: '#7d6c55'
+  cap: ''
+  cam: Apple iPhone 17 Pro Max
+  lens: iPhone 17 Pro Max back triple camera 2.22mm f/2.2
+  exp: 24mm · f/2.2 · 1/33s · ISO 800
+  date: '2026-07-10'
