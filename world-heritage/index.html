@@ -1,0 +1,80 @@
+---
+layout: default
+title: World Heritage Atlas
+permalink: /world-heritage/
+map: true
+body_class: wh-page
+description: "Every UNESCO World Heritage site on one map — the ones Fan has photographed, the wish list, and the ones at risk."
+---
+{%- assign H = site.data.heritage -%}
+<header class="wh-head">
+  <div class="wh-head-in">
+    <p class="kicker">UNESCO World Heritage · a personal atlas</p>
+    <h1>World Heritage <em>Atlas</em></h1>
+    <p class="wh-sub">All <b id="wh-total">1,200+</b> World Heritage sites on one map. Green ones I've photographed (click through to the album), purple ones are on my wish list.</p>
+    <div class="wh-stats">
+      <div><b id="st-v">{{ H.visited | size }}</b><span>sites visited</span></div>
+      <div><b id="st-c">–</b><span>countries</span></div>
+      <div><b id="st-w">{{ H.wishlist | size }}</b><span>on the wish list</span></div>
+      <div><b id="st-p">–</b><span>of the list seen</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="wh-wrap">
+  <div class="wh-bar">
+    <div class="wh-legend" id="wh-legend" role="group" aria-label="Show or hide">
+      <button class="wl on" data-s="v"><i class="dot v"></i>Visited <small id="n-v"></small></button>
+      <button class="wl on" data-s="w"><i class="dot w"></i>Wish list <small id="n-w"></small></button>
+      <button class="wl on" data-s="n"><i class="dot n"></i>Not yet <small id="n-n"></small></button>
+      <button class="wl on" data-s="r"><i class="dot r"></i>At risk <small id="n-r"></small></button>
+    </div>
+    <div class="wh-tools">
+      <div class="wh-cats" id="wh-cats">
+        <button class="on" data-k="">All</button><button data-k="C">Cultural</button><button data-k="N">Natural</button><button data-k="M">Mixed</button>
+      </div>
+      <input id="wh-q" type="search" placeholder="Search a site or country…" autocomplete="off" aria-label="Search sites">
+    </div>
+  </div>
+
+  <div class="wh-map" id="whmap" aria-label="Map of World Heritage sites"></div>
+  <p class="wh-note">At risk (red) = on UNESCO's <a href="https://whc.unesco.org/en/danger/">List of World Heritage in Danger</a>, or in a country under a US
+    <a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html">“Level 4 – Do Not Travel”</a> advisory
+    (<span id="wh-upd"></span>). Site data © UNESCO, used under CC BY-SA 3.0 IGO.</p>
+
+  <div class="wh-cols">
+    <section class="wh-panel">
+      <h2>Where I've been</h2>
+      <div class="wh-been" id="wh-been">
+      {%- assign done = "" | split: "" -%}
+      {%- for v in H.visited -%}{%- unless done contains v.album -%}{%- assign done = done | push: v.album -%}
+        {%- assign a = site.data.albums | where: "slug", v.album | first -%}{%- if a -%}
+        {%- assign ps = site.data.photos[a.slug] -%}{%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}
+        <a class="wb" href="{{ a.path }}" data-album="{{ a.slug }}">
+          {%- if cp -%}<img loading="lazy" src="/photos/{{ a.slug }}/t/{{ cp.f }}.webp" alt="">{%- endif -%}
+          <div><b>{{ a.title }}</b><ul>{%- for w in H.visited -%}{%- if w.album == v.album -%}<li data-id="{{ w.id }}"></li>{%- endif -%}{%- endfor -%}</ul></div>
+        </a>
+        {%- endif -%}{%- endunless -%}{%- endfor -%}
+      </div>
+    </section>
+    <section class="wh-panel">
+      <h2>Wish list</h2>
+      <ol class="wh-wish" id="wh-wish"></ol>
+      <p class="wh-hint">To add a site, put its number (shown in every map popup) under <code>wishlist:</code> in <code>_data/heritage.yml</code>.</p>
+    </section>
+  </div>
+
+  <section class="wh-panel wh-all">
+    <h2>All sites <small id="wh-count"></small></h2>
+    <div class="wh-list" id="wh-list"></div>
+    <button class="btn btn-ghost" id="wh-more" hidden>Show more</button>
+  </section>
+</section>
+
+<script>
+window.WH_VISITED = { {%- for v in H.visited -%}{%- assign a = site.data.albums | where: "slug", v.album | first -%}
+  "{{ v.id }}": {"t": {{ a.title | default: v.album | jsonify }}, "p": "{{ a.path }}"{%- assign ps = site.data.photos[v.album] -%}{%- if a and ps -%}{%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}, "img": "/photos/{{ a.slug }}/t/{{ cp.f }}.webp"{%- endif -%}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%} };
+window.WH_WISH = {{ H.wishlist | jsonify }};
+</script>
+<script defer src="/assets/js/heritage.js?v={{ site.time | date: '%s' }}"></script>

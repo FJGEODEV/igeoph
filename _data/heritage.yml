@@ -1,0 +1,106 @@
+# World Heritage Atlas (/world-heritage/). Edit freely on github.com.
+# Site numbers are UNESCO's: https://whc.unesco.org/en/list/<id>  (also shown in each map popup).
+#
+# visited  -> GREEN dot, linked to the album.  `album:` is the slug from albums.yml.
+# wishlist -> PURPLE dot. Just add the id.
+# Everything else is YELLOW, or RED if UNESCO lists it "In Danger" or it lies in a country
+# under a US "Do Not Travel" advisory (refresh with tools/build_heritage.py).
+
+visited:
+  # Europe
+  - {id: 1349, album: amsterdam-the-netherlands}   # Amsterdam Canal Ring
+  - {id: 857,  album: brussels-belgium}            # Grand-Place, Brussels
+  - {id: 292,  album: cologne-germany}             # Cologne Cathedral
+  - {id: 1726, album: bavaria-germany}             # Palaces of King Ludwig II (Neuschwanstein)
+  - {id: 169,  album: bavaria-germany}             # Würzburg Residence
+  - {id: 400,  album: budapest-hungary}            # Budapest, Banks of the Danube
+  - {id: 616,  album: prague-czech}                # Historic Centre of Prague
+  - {id: 1033, album: vienna-austria}              # Historic Centre of Vienna
+  - {id: 786,  album: vienna-austria}              # Schönbrunn
+  - {id: 784,  album: salzburg}                    # Historic Centre of Salzburg
+  - {id: 806,  album: hallstatt-austria}           # Hallstatt-Dachstein / Salzkammergut
+  - {id: 600,  album: paris-france}                # Paris, Banks of the Seine
+  - {id: 174,  album: florence-italy}              # Historic Centre of Florence
+  - {id: 91,   album: rome-italy}                  # Historic Centre of Rome
+  - {id: 394,  album: venice-italy}                # Venice and its Lagoon
+  - {id: 426,  album: london-british}              # Westminster Palace and Abbey
+  - {id: 488,  album: london-british}              # Tower of London
+  - {id: 728,  album: edinburgh-scotland}          # Old and New Towns of Edinburgh
+  - {id: 263,  album: lisbon-portugal}             # Jerónimos Monastery and Belém Tower
+  - {id: 723,  album: lisbon-portugal}             # Cultural Landscape of Sintra
+  - {id: 320,  album: spain}                       # Works of Antoni Gaudí
+  - {id: 822,  album: tallinn-estonia}             # Tallinn Old Town
+  # Middle East & Africa
+  - {id: 326,  album: petra-jordan}                # Petra
+  - {id: 1377, album: wadi-rum-jordan}             # Wadi Rum
+  - {id: 1192, album: bahrain}                     # Qal'at al-Bahrain
+  - {id: 89,   album: egypt}                       # Historic Cairo
+  - {id: 86,   album: egypt}                       # Pyramid Fields from Giza to Dahshur
+  - {id: 331,  album: morocco}                     # Medina of Marrakesh
+  - {id: 170,  album: morocco}                     # Medina of Fez
+  - {id: 38,   album: tunisia}                     # Amphitheatre of El Jem
+  # Asia
+  - {id: 668,  album: angkor-cambodia}             # Angkor
+  - {id: 592,  album: borobudur-indonesia}         # Borobudur
+  - {id: 642,  album: borobudur-indonesia}         # Prambanan
+  - {id: 672,  album: hanoi-vietnam}               # Ha Long Bay
+  - {id: 1328, album: hanoi-vietnam}               # Imperial Citadel of Thang Long
+  - {id: 441,  album: xian-china}                  # Terracotta Army (Mausoleum of the First Qin Emperor)
+  - {id: 1442, album: xian-china}                  # Silk Roads: Chang'an-Tianshan Corridor
+  - {id: 811,  album: yunnan-china}                # Old Town of Lijiang
+  - {id: 1418, album: tokyo-japan}                 # Fujisan
+  # Oceania
+  - {id: 166,  album: sydney-australia}            # Sydney Opera House
+  - {id: 154,  album: cairns-great-barrier-reef}   # Great Barrier Reef
+  # Americas
+  - {id: 300,  album: quebec-canada}               # Old Québec
+  - {id: 304,  album: banff-national-park-canada}  # Canadian Rocky Mountain Parks
+  - {id: 354,  album: glacier-national-park}       # Waterton Glacier International Peace Park
+  - {id: 28,   album: yellowstone-national-park-wyoming}  # Yellowstone
+  - {id: 412,  album: mexico-city-mexico}          # Historic Centre of Mexico City and Xochimilco
+  - {id: 1182, album: los-cabos-mexico}            # Islands and Protected Areas of the Gulf of California
+  - {id: 65,   album: guatemala}                   # Antigua Guatemala
+  - {id: 273,  album: cusco-peru}                  # City of Cuzco
+  - {id: 274,  album: peru}                        # Machu Picchu
+  - {id: 500,  album: lima}                        # Historic Centre of Lima
+  - {id: 1100, album: brazil}                      # Rio de Janeiro: Carioca Landscapes
+  - {id: 1611, album: lencois-maranhenses-brazil}  # Lençóis Maranhenses
+  - {id: 715,  album: easter-island-chile}         # Rapa Nui
+
+  # Probably visited too (photos were taken close by) - move a line up to turn it green:
+  # - {id: 286,  album: rome-italy}                # Vatican City
+  # - {id: 93,   album: milan-italy}               # Santa Maria delle Grazie, "The Last Supper"
+  # - {id: 804,  album: spain}                     # Palau de la Música Catalana / Hospital de Sant Pau
+  # - {id: 1618, album: spain}                     # Paseo del Prado and Buen Retiro, Madrid
+  # - {id: 583,  album: helsinki-finland}          # Fortress of Suomenlinna
+  # - {id: 816,  album: seoul-korea}               # Changdeokgung Palace
+  # - {id: 738,  album: seoul-korea}               # Jongmyo Shrine
+  # - {id: 1483, album: singapore}                 # Singapore Botanic Gardens
+  # - {id: 1542, album: bahrain}                   # Dilmun Burial Mounds
+  # - {id: 1364, album: bahrain}                   # Pearling, Testimony of an Island Economy
+  # - {id: 486,  album: cairns-great-barrier-reef} # Wet Tropics of Queensland
+  # - {id: 1306, album: sydney-australia}          # Australian Convict Sites (Hyde Park Barracks)
+  # - {id: 369,  album: belfast-northern-ireland}  # Giant's Causeway
+  # - {id: 409,  album: hawaii}                    # Hawaii Volcanoes National Park
+
+wishlist:   # a starter list - replace with your own
+  - 1      # Galápagos Islands
+  - 303    # Iguazu National Park
+  - 145    # Los Glaciares National Park (Perito Moreno)
+  - 75     # Grand Canyon National Park
+  - 308    # Yosemite National Park
+  - 438    # The Great Wall
+  - 640    # Wulingyuan (Zhangjiajie)
+  - 637    # Jiuzhaigou Valley
+  - 688    # Historic Monuments of Ancient Kyoto
+  - 252    # Taj Mahal
+  - 357    # Göreme and Cappadocia
+  - 356    # Historic Areas of Istanbul
+  - 404    # Acropolis, Athens
+  - 95     # Old City of Dubrovnik
+  - 314    # Alhambra, Granada
+  - 156    # Serengeti National Park
+  - 509    # Victoria Falls
+  - 447    # Uluru-Kata Tjuta
+  - 551    # Te Wahipounamu, New Zealand
+  - 1149   # Ilulissat Icefjord, Greenland
