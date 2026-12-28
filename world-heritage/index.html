@@ -40,7 +40,9 @@ description: "Every UNESCO World Heritage site on one map — the ones Fan has p
   <div class="wh-map" id="whmap" aria-label="Map of World Heritage sites"></div>
   <p class="wh-note">At risk (red) = on UNESCO's <a href="https://whc.unesco.org/en/danger/">List of World Heritage in Danger</a>, or in a country under a US
     <a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html">“Level 4 – Do Not Travel”</a> advisory
-    (<span id="wh-upd"></span>). Site data © UNESCO, used under CC BY-SA 3.0 IGO.</p>
+    (<span id="wh-upd"></span>). Site data © UNESCO, used under CC BY-SA 3.0 IGO.
+    <button class="wh-edit" id="wh-edit" type="button">✎ Edit</button></p>
+  <div class="wh-editbar" id="wh-editbar" hidden><b>Edit mode</b> Tick <span class="wc-demo"></span> next to any site you have visited, in the list below or in a map popup. It turns green and is saved to the website (live in about a minute). <span id="wh-save"></span> <button type="button" id="wh-lock">Lock</button></div>
 
   <div class="wh-cols">
     <section class="wh-panel">
@@ -56,6 +58,7 @@ description: "Every UNESCO World Heritage site on one map — the ones Fan has p
         </a>
         {%- endif -%}{%- endunless -%}{%- endfor -%}
       </div>
+      <div class="wh-been2" id="wh-been2-wrap" hidden><h3>Also visited <small>(no photos here yet)</small></h3><ul id="wh-been2"></ul></div>
     </section>
     <section class="wh-panel">
       <h2>Wish list</h2>
@@ -76,5 +79,6 @@ window.WH_VISITED = { {%- for v in H.visited -%}{%- assign a = site.data.albums 
   "{{ v.id }}": {"t": {{ a.title | default: v.album | jsonify }}, "p": "{{ a.path }}"{%- assign ps = site.data.photos[v.album] -%}{%- if a and ps -%}{%- assign cp = ps | where: "f", a.cover | first -%}{%- unless cp -%}{%- assign cp = ps[0] -%}{%- endunless -%}, "img": "/photos/{{ a.slug }}/t/{{ cp.f }}.webp"{%- endif -%}}{% unless forloop.last %},{% endunless %}
 {%- endfor -%} };
 window.WH_WISH = {{ H.wishlist | jsonify }};
+window.WH_BEEN = {{ site.data.heritage_been | jsonify }} || [];
 </script>
 <script defer src="/assets/js/heritage.js?v={{ site.time | date: '%s' }}"></script>
