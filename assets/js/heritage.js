@@ -102,8 +102,8 @@
   }
 
   function panels() {
-    const cnt = { v: 0, w: 0, n: 0, r: 0 }; SITES.forEach(s => cnt[s.st]++);
-    Object.keys(cnt).forEach(k => $('#n-' + k).textContent = fmt(cnt[k]));
+    const cnt = { v: 0, w: 0, n: 0, r: 0 }; SITES.forEach(s => { if (s.st in cnt) cnt[s.st]++; });
+    ['v', 'w', 'n', 'r'].forEach(k => $('#n-' + k).textContent = fmt(cnt[k]));
     // countries: each single-country site counts its country; a transboundary one adds one only if none is counted yet
     const seen = SITES.filter(s => s.st === 'v'), cs = new Set();
     seen.filter(s => !s.c.includes(',')).forEach(s => cs.add(s.c));
@@ -188,7 +188,7 @@
   });
 
   fetch('/assets/heritage.json').then(r => r.json()).then(data => {
-    SITES = data.sites; SITES.forEach(s => { byId[s.id] = s; });
+    SITES = data.sites; SITES.forEach(s => { byId[s.id] = s; s.st = status(s); });
     $('#wh-total').textContent = fmt(SITES.length);
     $('#wh-upd').textContent = 'data as of ' + data.meta.updated;
     document.querySelectorAll('#wh-been li').forEach(li => { const s = byId[li.dataset.id]; li.textContent = s ? s.n : '#' + li.dataset.id; });
