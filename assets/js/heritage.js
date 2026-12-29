@@ -114,7 +114,7 @@
     const b2 = [...BEEN].filter(id => !VIS[id]).map(id => byId[id]).filter(Boolean).sort((a, b) => a.c.localeCompare(b.c) || a.n.localeCompare(b.n));
     $('#wh-been2-wrap').hidden = !b2.length;
     $('#wh-been2').innerHTML = b2.map(s => `<li><button data-id="${s.id}"><i class="dot v"></i>${esc(s.n)}</button>${box(s)}<span>${esc(s.c)}</span></li>`).join('');
-    $('#wh-wish').innerHTML = [...WISH].map(id => byId[id]).filter(Boolean)
+    $('#wh-wish').innerHTML = [...WISH].map(id => byId[id]).filter(s => s && s.st !== 'v')      // visited ones drop off the list
       .map(s => `<li><button data-id="${s.id}"><i class="dot ${s.st}"></i>${esc(s.n)}</button>${box(s)}<span>${esc(s.c)}</span></li>`).join('');
   }
 
