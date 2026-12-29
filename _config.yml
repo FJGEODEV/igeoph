@@ -25,6 +25,8 @@ regions:
   - {key: africa,         label: Africa,          path: /gallery/africa/}
   - {key: oceania,        label: Oceania,         path: /gallery/oceania/}
   - {key: national-parks, label: National Parks,  path: /national-park-gallery/}
+# Journal (/world/blog/ and _posts/): false hides every link to it; set true to show it again.
+journal: false
 links:
   research: https://jiangfan.us
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, .jekyll-cache]

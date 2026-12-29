@@ -40,7 +40,7 @@ body_class: album-page
 
 {%- assign related = "" | split: "" -%}
 {%- for po in site.posts -%}{%- if po.albums contains a.slug -%}{%- assign related = related | push: po -%}{%- endif -%}{%- endfor -%}
-{% if related.size > 0 %}
+{% if site.journal and related.size > 0 %}
   <div class="sec-head reveal" style="margin-top:64px"><p class="kicker">From the journal</p></div>
   <div class="posts">{% for po in related %}{% include postcard.html post=po %}{% endfor %}</div>
 {% endif %}

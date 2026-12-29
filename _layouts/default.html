@@ -29,7 +29,7 @@
     <a href="/#places">Places</a>
     <a href="/#map">Map</a>
     <a href="/world-heritage/">World Heritage</a>
-    <a href="/world/blog/">Journal</a>
+    {% if site.journal %}<a href="/world/blog/">Journal</a>{% endif %}
     <a href="/world/who-am-i/">About</a>
   </nav>
 </header>
@@ -45,7 +45,7 @@
     <div class="foot-cols">
       <div><h4>Cities</h4>{% for r in site.regions %}{% unless r.key == "national-parks" %}{% assign rn = site.data.albums | where: "region", r.key | size %}{% if rn > 0 %}<a href="{{ r.path }}">{{ r.label }}</a>{% endif %}{% endunless %}{% endfor %}</div>
       <div><h4>Nature</h4><a href="/national-park-gallery/">National Parks</a><a href="/#map">World map</a><a href="/world-heritage/">World Heritage Atlas</a></div>
-      <div><h4>More</h4><a href="/world/blog/">Journal</a><a href="/world/who-am-i/">About</a><a href="{{ site.links.research }}">Research ↗</a></div>
+      <div><h4>More</h4>{% if site.journal %}<a href="/world/blog/">Journal</a>{% endif %}<a href="/world/who-am-i/">About</a><a href="{{ site.links.research }}">Research ↗</a></div>
     </div>
   </div>
   <div class="foot-copy">© {{ site.time | date: "%Y" }} {{ site.author }} · All photographs are the author's own; please ask before reuse.</div>

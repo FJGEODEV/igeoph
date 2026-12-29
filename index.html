@@ -43,7 +43,7 @@ body_class: home
   {% include grid.html albums=site.data.albums %}
 </section>
 
-{% if site.posts.size > 0 %}
+{% if site.journal and site.posts.size > 0 %}
 <section class="sec" id="journal">
   <div class="sec-head reveal"><p class="kicker">Notes from the road</p><h2>Journal</h2></div>
   <div class="posts">
