@@ -31,7 +31,8 @@
   map.setView([22, 12], 2);
   map.on('click', () => map.scrollWheelZoom.enable());
   el.addEventListener('mouseleave', () => map.scrollWheelZoom.disable());
-  const base = L.canvas({ padding: 0.5 }), dots = L.canvas({ padding: 0.5, tolerance: 4 });
+  map.createPane('basemap'); map.getPane('basemap').style.zIndex = 350; map.getPane('basemap').style.pointerEvents = 'none';
+  const base = L.canvas({ padding: 0.5, pane: 'basemap' }), dots = L.canvas({ padding: 0.5, tolerance: 4 });
   const grat = [];
   for (let la = -60; la <= 80; la += 20) grat.push([[la, -540], [la, 540]]);
   for (let lo = -540; lo <= 540; lo += 30) grat.push([[-85, lo], [85, lo]]);
@@ -43,6 +44,20 @@
       L.polyline(shift(w.borders, d), { renderer: base, color: '#d9d0bd', weight: 0.6, interactive: false }).addTo(map);
     });
   });
+
+  // country names (Natural Earth label points); shown by zoom, under the dots, never clickable
+  map.createPane('labels'); map.getPane('labels').style.zIndex = 390; map.getPane('labels').style.pointerEvents = 'none';
+  let CL = [];
+  fetch('/assets/countries.json').then(r => r.json()).then(list => {
+    CL = list.map(([n, lat, lon, z]) => ({ z, m: L.marker([lat, lon], { pane: 'labels', interactive: false, keyboard: false,
+      icon: L.divIcon({ className: 'cl' + (z < 2.5 ? ' cl-big' : z >= 4 ? ' cl-sm' : ''), html: `<span>${esc(n)}</span>`, iconSize: null }) }) }));
+    labels();
+  });
+  function labels() {
+    const zm = map.getZoom() + 0.7;
+    CL.forEach(c => { const on = c.z <= zm; if (on && !map.hasLayer(c.m)) c.m.addTo(map); else if (!on && map.hasLayer(c.m)) map.removeLayer(c.m); });
+  }
+  map.on('zoomend', labels);
 
   let SITES = [], byId = {}, layers = [];
   const state = { on: { v: 1, w: 1, n: 1, r: 1 }, k: '', q: '', shown: 150 };

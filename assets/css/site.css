@@ -293,3 +293,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:.005em;line-hei
 .wh-been2 li{display:flex;gap:8px;align-items:center;break-inside:avoid;padding:5px 0;font-size:13.5px}.wh-been2 li span{color:var(--pi2);font-size:12px;margin-left:auto}
 .wh-been2 button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;display:inline-flex;gap:8px;align-items:center;text-align:left}
 @media (max-width:860px){.wh-cols{grid-template-columns:1fr}.wr{grid-template-columns:14px 1fr 70px}.wr span:not(.wr-y),.wr-y{display:none}.wr.wr-e{grid-template-columns:14px 1fr 22px 70px}.wh-been2 ul{columns:1}.wh-tools input{min-width:0;flex:1}}
+.wh-map .cl{pointer-events:none}
+.wh-map .cl span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:500 10.5px/1 var(--sans);letter-spacing:.06em;
+  text-transform:uppercase;color:#7d7463;text-shadow:0 0 2px #fbf8f0,0 0 3px #fbf8f0,0 0 5px #fbf8f0,0 0 8px #fbf8f0}
+.wh-map .cl-big span{font-size:12px;letter-spacing:.14em;color:#7a7160}
+.wh-map .cl-sm span{font-size:9.5px;letter-spacing:.03em;text-transform:none;color:#958c7b}
